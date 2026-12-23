@@ -1,0 +1,33 @@
+// Portão RESF: falha o build se um contrato quebrar.
+import fs from "node:fs"; import path from "node:path";
+const E = JSON.parse(fs.readFileSync("data/empreendimentos.json")), C = JSON.parse(fs.readFileSync("site.config.json")), err = [];
+const anda = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(f => f.isDirectory() ? anda(path.join(d, f.name)) : [path.join(d, f.name)]);
+const P = anda("dist").filter(f => f.endsWith(".html")), tit = new Map(), des = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const PROIBIDOS = [/vibraresidencial\.com\.br/, /blob\.core\.windows/, /GTM-MHBH3GP|G-Q55V8X1X3Y|AW-724629889|AW-482026365|616291712486268|2614420589848/, /tegra/i, /GTM-PGCR4R47/, /\b(undefined|NaN|null null)\b/, /href="[^"]*(google\.com\/maps\/search)/];
+for (const f of P) {
+  const h = fs.readFileSync(f, "utf8"), e = m => err.push(`${f}: ${m}`);
+  if ((h.match(/<h1[ >]/g) || []).length !== 1) e("deve ter um H1");
+  const t = h.match(/<title>(.*?)<\/title>/)[1]; if (tit.has(t)) e("título repetido em " + tit.get(t)); tit.set(t, f);
+  for (const r of PROIBIDOS) { const m = h.match(r); if (m) e("conteúdo proibido: " + m[0]); }
+  if (!C.publicado && !h.includes('content="noindex,nofollow"')) e("sem noindex em homologação");
+  for (const [, u] of h.matchAll(/(?:href|src|srcset)="(\/[^"#?]*)/g)) if (!fs.existsSync("dist" + u + (u.endsWith("/") ? "index.html" : ""))) e("link quebrado " + u);
+  for (const [, a] of h.matchAll(/href="#([^"]+)"/g)) if (!h.includes(`id="${a}"`)) e("âncora sem destino #" + a);
+  for (const [i] of h.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(i) || !/ width="\d+"/.test(i)) e("img sem alt ou dimensão");
+  const g = JSON.parse(h.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])["@graph"], fq = g.find(n => n["@type"] === "FAQPage");
+  const vis = [...h.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(m => des(m[1]) + "|" + des(m[2]));
+  if (JSON.stringify(vis) !== JSON.stringify((fq?.mainEntity || []).map(q => q.name + "|" + q.acceptedAnswer.text))) e("FAQ visível difere do JSON-LD");
+}
+for (const x of E) {
+  const h = fs.readFileSync(`dist/empreendimentos/${x.slug}/index.html`, "utf8"), e = m => err.push(`${x.slug}: ${m}`);
+  if ((h.match(/class="fact"/g) || []).length !== 4) e("faixa de fatos deve ter 4 posições");
+  const proprio = h.split("Compare com os mais próximos")[0];
+  if (!x.vendido && !x.preco && /Preço a partir de/.test(proprio)) e("preço em breve lançamento");
+  if (x.preco && !proprio.includes("R$ " + x.preco.toLocaleString("pt-BR"))) e("preço ausente");
+  if (!x.vendido && !x.preco && /à venda/.test(proprio)) e("breve lançamento descrito como à venda");
+  if (x.vendido && /id="valores"/.test(h)) e("bloco de valores em esgotado");
+  if (!/<picture>/.test(h)) e("sem capa");
+}
+if (C.publicado) for (const [k, v] of Object.entries({ "corretor.nome": C.corretor.nome, "corretor.creci": C.corretor.creci, "corretor.telefone": C.corretor.telefone, "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "privacidade.email": C.privacidade.email })) if (!v) err.push(`publicado=true exige ${k}`);
+if (C.habitacao.vigencia !== String(new Date().getFullYear())) console.warn(`AVISO: limites HIS/HMP são de ${C.habitacao.vigencia}; revisar o decreto do ano.`);
+if (err.length) { console.error(err.slice(0, 40).join("\n") + `\n${err.length} erro(s)`); process.exit(1); }
+console.log(`validate: ${P.length} páginas, ${tit.size} títulos únicos, 0 erros`);

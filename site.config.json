@@ -1,0 +1,17 @@
+{
+  "_leia": "Fonte única de identidade, canal e medição. null = não configurado: o recurso fica desligado, nunca simulado.",
+  "publicado": false,
+  "dominio": "https://morevibra.vercel.app",
+  "nome": "MoreVibra",
+  "corretor": { "nome": null, "creci": null, "imobiliaria": null, "telefone": null, "whatsapp": null },
+  "privacidade": { "controlador": null, "email": null },
+  "greenn": { "endpoint": "https://back.gdigital.com.br/form/register", "tenant_id": "313", "form_id": null, "title": "MoreVibra" },
+  "medicao": { "gtm": null },
+  "habitacao": {
+    "norma": "Decreto Municipal 64.895/2026",
+    "vigencia": "2026",
+    "HIS-1": { "renda": 4863, "percapita": 810.5, "preco": 276102.2 },
+    "HIS-2": { "renda": 9726, "percapita": 1621, "preco": 383636.74 },
+    "HMP": { "renda": 16210, "percapita": 2431.5, "preco": 537672.71 }
+  }
+}

@@ -1,0 +1,4282 @@
+{
+ "midia": {
+  "bios-santo-amaro": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_191605_Fachada",
+    "v": [
+     {
+      "src": "/img/bios-santo-amaro/capa-640.webp",
+      "w": 640,
+      "h": 319
+     }
+    ]
+   }
+  },
+  "bios-veleiros": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_174815_Fachada",
+    "v": [
+     {
+      "src": "/img/bios-veleiros/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-estacao-sao-mateus": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_151919_Acesso",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/capa-640.webp",
+      "w": 640,
+      "h": 360
+     },
+     {
+      "src": "/img/vibra-estacao-sao-mateus/capa-1280.webp",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_152203_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_153205_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_153438_Fitness",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_153554_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_153920_Piquenique",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_160419_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_152442_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/fachada-01-960.webp",
+      "w": 960,
+      "h": 1152
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260911_131350_251117_171041_Planta.webp",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/planta-01-960.webp",
+      "w": 960,
+      "h": 760
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260911_131133_251117_171158_Planta.webp",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/planta-02-960.webp",
+      "w": 960,
+      "h": 661
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251031_171436_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-sao-mateus/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-parque-cidade-universitaria": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174508_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/capa-640.webp",
+      "w": 640,
+      "h": 423
+     },
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/capa-1280.webp",
+      "w": 1018,
+      "h": 673
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174151_Pisicina",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-01-960.webp",
+      "w": 960,
+      "h": 534
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174214_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-02-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174234_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-03-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174253_Bicicletário",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-04-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174312_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-05-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174337_Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174526_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/fachada-01-960.webp",
+      "w": 960,
+      "h": 960
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174551_Implantação",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-01-960.webp",
+      "w": 960,
+      "h": 660
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_143512_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-02-960.webp",
+      "w": 960,
+      "h": 1013
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260612_163558_Planta%20PQ%20Cidade",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-03-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260612_165558_Planta%20PQ%20Cidade%20Uni",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-04-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260612_165704_Planta%20PQ%20Cidade%20Uni",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-05-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260612_165837_Planta%20PQ%20Cidade%20Uni",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/planta-06-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250826_174400_Espaço%20bar",
+    "v": [
+     {
+      "src": "/img/vibra-parque-cidade-universitaria/lazer-07-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   }
+  },
+  "vibe-campo-belo": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_175019_Fachada",
+    "v": [
+     {
+      "src": "/img/vibe-campo-belo/capa-640.webp",
+      "w": 640,
+      "h": 853
+     }
+    ]
+   }
+  },
+  "vibe-pinheiros": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_155001_Fachada",
+    "v": [
+     {
+      "src": "/img/vibe-pinheiros/capa-640.webp",
+      "w": 640,
+      "h": 711
+     }
+    ]
+   }
+  },
+  "vibe-vila-olimpia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_160228_FachadaVibeOlimpia.jpg",
+    "v": [
+     {
+      "src": "/img/vibe-vila-olimpia/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-arte-barra-funda": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251030_153818_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-arte-barra-funda/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-barra-funda": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_162126_FachadaBarraFunda.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-barra-funda/capa-640.webp",
+      "w": 640,
+      "h": 821
+     }
+    ]
+   }
+  },
+  "vibra-belenzinho": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_120946_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/capa-640.webp",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "src": "/img/vibra-belenzinho/capa-1280.webp",
+      "w": 1280,
+      "h": 1280
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122146_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-01-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122239_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-02-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122312_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122357_Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-04-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122451_Salão%20de%20Festa",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-05-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122538_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-06-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121203_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/fachada-01-960.webp",
+      "w": 960,
+      "h": 1200
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121048_27m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-01-960.webp",
+      "w": 960,
+      "h": 876
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121325_37m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-02-960.webp",
+      "w": 960,
+      "h": 761
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121421_37m²%20Final%2017",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-03-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121543_38m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-04-960.webp",
+      "w": 960,
+      "h": 1116
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121708_38m²%20Final%2008",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-05-960.webp",
+      "w": 960,
+      "h": 1116
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121752_42m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-06-960.webp",
+      "w": 960,
+      "h": 863
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122625_Espaço%20Gourmet",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_121922_43m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-07-960.webp",
+      "w": 960,
+      "h": 881
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260706_122103_45m²",
+    "v": [
+     {
+      "src": "/img/vibra-belenzinho/planta-08-960.webp",
+      "w": 960,
+      "h": 830
+     }
+    ]
+   }
+  },
+  "vibra-butanta": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_152934_fachadaButanta.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-butanta/capa-640.webp",
+      "w": 640,
+      "h": 746
+     }
+    ]
+   }
+  },
+  "vibra-cambuci": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241128_103655_Vibra_Av_do_Estado_Piscina_R01_Cambuci.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-cambuci/capa-640.webp",
+      "w": 640,
+      "h": 320
+     }
+    ]
+   }
+  },
+  "vibra-campo-limpo": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_153108_FachadaLimpo.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-campo-limpo/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-casa-verde": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_173304_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-casa-verde/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-cidade-universitaria": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_143944_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-cidade-universitaria/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-conceicao": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_162319_FachadaConceicao.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-conceicao/capa-640.webp",
+      "w": 640,
+      "h": 499
+     }
+    ]
+   }
+  },
+  "vibra-conselheiro-carrao": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_151302_Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/capa-640.webp",
+      "w": 640,
+      "h": 360
+     },
+     {
+      "src": "/img/vibra-conselheiro-carrao/capa-1280.webp",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153626_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153651_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153809_Pet%20Place",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_154556_Espaço%20Luau",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_154827_Mini%20Quadra",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_154903_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_154002_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/fachada-01-960.webp",
+      "w": 864,
+      "h": 1080
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153836_Planta%2037m²",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/planta-01-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153855_Planta%2037m²",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/planta-02-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153918_Implantação",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/planta-03-960.webp",
+      "w": 960,
+      "h": 811
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_153939_Planta%20de%2041m²",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/planta-04-960.webp",
+      "w": 960,
+      "h": 1067
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_154534_Planta%20de%2026m²",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/planta-05-960.webp",
+      "w": 960,
+      "h": 1052
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251209_155209_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-conselheiro-carrao/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-cupece": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241127_100944_Piscina_REV03HR.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-cupece/capa-640.webp",
+      "w": 640,
+      "h": 499
+     }
+    ]
+   }
+  },
+  "vibra-eiras-garcia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_231320_EIG-IMG-BR-0002-FAC-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-eiras-garcia/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230723_EIG-IMG-BR-0001-BEL-R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230743_EIG-IMG-BR-0001-BRI-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-02-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230759_EIG-IMG-BR-0001-CHU-R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230829_EIG-IMG-BR-0001-COW-R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-04-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230854_EIG-IMG-BR-0001-FES-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-05-960.webp",
+      "w": 960,
+      "h": 502
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230912_EIG-IMG-BR-0001-FIT-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-06-960.webp",
+      "w": 960,
+      "h": 273
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261203_145358_VIBRA_EIG_FACHADA_NOTURNA_F5_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/fachada-01-960.webp",
+      "w": 960,
+      "h": 1200
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230238_EIG-IMG-BR-0001_T06_R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-01-960.webp",
+      "w": 960,
+      "h": 1254
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230316_EIG-IMG-BR-0001_T08_R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-02-960.webp",
+      "w": 960,
+      "h": 892
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230429_EIG-IMG-BR-0001_T14_1_SS_R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-03-960.webp",
+      "w": 960,
+      "h": 674
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230518_EIG-IMG-BR-0001_T19_1_SS_R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-04-960.webp",
+      "w": 960,
+      "h": 735
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230605_EIG-IMG-BR-0001_T27_R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-05-960.webp",
+      "w": 960,
+      "h": 827
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230642_EIG-IMG-BR-0001_T31_R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-06-960.webp",
+      "w": 960,
+      "h": 1257
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_230936_EIG-IMG-BR-0001-FUN-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/lazer-07-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_231011_EIG-IMG-BR-0001-IMP-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-07-960.webp",
+      "w": 960,
+      "h": 521
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261124_231840_EIG-IMG-BR-0001-T09-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-08-960.webp",
+      "w": 960,
+      "h": 694
+     }
+    ]
+   },
+   "planta-09": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261203_235530_24m.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-09-960.webp",
+      "w": 960,
+      "h": 892
+     }
+    ]
+   },
+   "planta-10": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261203_235616_33m_1_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-10-960.webp",
+      "w": 960,
+      "h": 694
+     }
+    ]
+   },
+   "planta-11": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261203_235640_33m.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-11-960.webp",
+      "w": 960,
+      "h": 674
+     }
+    ]
+   },
+   "planta-12": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261203_235708_35m.webp",
+    "v": [
+     {
+      "src": "/img/vibra-eiras-garcia/planta-12-960.webp",
+      "w": 960,
+      "h": 735
+     }
+    ]
+   }
+  },
+  "vibra-estacao-adolfo-pinheiro": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260504_151352_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-adolfo-pinheiro/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-estacao-campo-belo": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251118_174942_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-belo/capa-640.webp",
+      "w": 640,
+      "h": 914
+     }
+    ]
+   }
+  },
+  "vibra-estacao-campo-limpo": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172549_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/capa-640.webp",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "src": "/img/vibra-estacao-campo-limpo/capa-1280.webp",
+      "w": 1280,
+      "h": 1279
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173122_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173153_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-02-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173231_Salão%20de%20festas",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173344_Salão%20de%20jogos",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-04-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173425_Salão%20gourmet",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-05-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173506_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-06-960.webp",
+      "w": 960,
+      "h": 623
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172703_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/fachada-01-960.webp",
+      "w": 960,
+      "h": 1200
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172747_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/planta-01-960.webp",
+      "w": 960,
+      "h": 1051
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172821_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/planta-02-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172917_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/planta-03-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_172940_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/planta-04-960.webp",
+      "w": 960,
+      "h": 893
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_173005_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/planta-05-960.webp",
+      "w": 960,
+      "h": 600
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_174259_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-campo-limpo/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-estacao-capao-redondo": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_162204_FachadaCapaoRedondo.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-capao-redondo/capa-640.webp",
+      "w": 640,
+      "h": 435
+     }
+    ]
+   }
+  },
+  "vibra-estacao-freguesia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_175414_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-freguesia/capa-640.webp",
+      "w": 640,
+      "h": 711
+     }
+    ]
+   }
+  },
+  "vibra-estacao-giovanni": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163208_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-estacao-giovanni/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163245_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163311_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163357_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-03-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163430_Espaço%20de%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-04-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163446_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-05-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163504_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163221_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/fachada-01-960.webp",
+      "w": 960,
+      "h": 799
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163933_26%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/planta-01-960.webp",
+      "w": 960,
+      "h": 1030
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_164017_34%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/planta-02-960.webp",
+      "w": 960,
+      "h": 677
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_164044_37%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/planta-03-960.webp",
+      "w": 960,
+      "h": 777
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_164120_39%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/planta-04-960.webp",
+      "w": 960,
+      "h": 1098
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_164217_42%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/planta-05-960.webp",
+      "w": 960,
+      "h": 1055
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_163526_Mini%20Mercado",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-giovanni/lazer-07-960.webp",
+      "w": 960,
+      "h": 697
+     }
+    ]
+   }
+  },
+  "vibra-estacao-oratorio": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260510_181226_FACHADA%20-%20ORATORIO",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-oratorio/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-estacao-vila-prudente": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_112837_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-estacao-vila-prudente/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113006_Mini%20Mercado",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-01-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113054_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-02-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113107_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113121_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-04-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113137_Espaço%20Piquenique",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113214_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_112901_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/fachada-01-960.webp",
+      "w": 960,
+      "h": 1198
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113643_34%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/planta-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113713_37%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/planta-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113738_41%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/planta-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250929_113230_Pet%20Care",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-prudente/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-estacao-vila-sonia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_095726_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/capa-640.webp",
+      "w": 640,
+      "h": 753
+     },
+     {
+      "src": "/img/vibra-estacao-vila-sonia/capa-1280.webp",
+      "w": 1190,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_095846_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-01-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100012_Gourmet/Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100048_Mini%20Mercado",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100118_Espaço%20de%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-04-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100141_Espaço%20Luau",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-05-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100204_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_095805_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/fachada-01-960.webp",
+      "w": 960,
+      "h": 640
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260911_124740_planta_vilasonia_1080_1080.webp",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/planta-01-960.webp",
+      "w": 960,
+      "h": 806
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250930_100230_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-estacao-vila-sonia/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  },
+  "vibra-imirim": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_153004_FachadaImirim.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-imirim/capa-640.webp",
+      "w": 640,
+      "h": 426
+     }
+    ]
+   }
+  },
+  "vibra-interlagos": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_160048_FachadaInterlagos.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-interlagos/capa-640.webp",
+      "w": 640,
+      "h": 397
+     }
+    ]
+   }
+  },
+  "vibra-jardim-bonfiglioli": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260206_095342_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/capa-640.webp",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/capa-1280.webp",
+      "w": 1280,
+      "h": 1279
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_081749_Bonfiglioli%20Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_082100_Bonfiglioli%20Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_082141_Bonfiglioli%20Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_082306_Bonfiglioli%20Salão%20de%20Festa",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_082411_Bonfiglioli%20Academia",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_082519_Bonfiglioli%20Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_091628_Bonfiglioli%20Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/fachada-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_155616_32m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-01-960.webp",
+      "w": 960,
+      "h": 721
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_155743_34m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-02-960.webp",
+      "w": 960,
+      "h": 1274
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_155807_42m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-03-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_155945_37m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-04-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_160038_Implantação",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-05-960.webp",
+      "w": 960,
+      "h": 780
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260701_160315_42m²%20-%20Closet",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/planta-06-960.webp",
+      "w": 960,
+      "h": 1008
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260609_090525_Bonfiglioli%20Luau",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-bonfiglioli/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-jardim-marajoara": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241127_102204_Marajoara_Fachada%20(1).jpg",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-marajoara/capa-640.webp",
+      "w": 640,
+      "h": 533
+     }
+    ]
+   }
+  },
+  "vibra-jardim-prudencia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_112458_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/capa-640.webp",
+      "w": 640,
+      "h": 796
+     },
+     {
+      "src": "/img/vibra-jardim-prudencia/capa-1280.webp",
+      "w": 1125,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113021_Luau",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-01-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113049_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113115_Espaço%20Gourmet",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113136_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-04-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113159_Minimercado",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-05-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113229_Pet%20Care",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-06-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_112527_Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/fachada-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115415_Implantação",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-01-960.webp",
+      "w": 960,
+      "h": 802
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115533_41m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-02-960.webp",
+      "w": 960,
+      "h": 675
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115620_37m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-03-960.webp",
+      "w": 960,
+      "h": 761
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115659_39m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-04-960.webp",
+      "w": 960,
+      "h": 1195
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115733_24m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-05-960.webp",
+      "w": 960,
+      "h": 1000
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_115815_43m²",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-06-960.webp",
+      "w": 960,
+      "h": 920
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_113256_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261217_143554_42.webp",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-07-960.webp",
+      "w": 960,
+      "h": 920
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261217_143635_34.webp",
+    "v": [
+     {
+      "src": "/img/vibra-jardim-prudencia/planta-08-960.webp",
+      "w": 867,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "vibra-joao-dias": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250320_150327_fachada_03.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-joao-dias/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-jurubatuba": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260510_170516_FACHADA%20JURUBATUBA",
+    "v": [
+     {
+      "src": "/img/vibra-jurubatuba/capa-640.webp",
+      "w": 640,
+      "h": 533
+     }
+    ]
+   }
+  },
+  "vibra-lapa": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_164325_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-lapa/capa-640.webp",
+      "w": 640,
+      "h": 903
+     }
+    ]
+   }
+  },
+  "vibra-marechal-tito": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260911_140225_fachadatito.webp",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-marechal-tito/capa-1280.webp",
+      "w": 1080,
+      "h": 1350
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251030_142825_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_150157_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_150355_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_151619_Salão%20Gourmet/Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-04-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_151825_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-05-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_153305_Salão%20de%20jogos",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260911_140203_Portariatito.webp",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/fachada-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251118_154314_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/planta-01-960.webp",
+      "w": 960,
+      "h": 661
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251118_154351_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/planta-02-960.webp",
+      "w": 960,
+      "h": 760
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251118_154439_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/planta-03-960.webp",
+      "w": 960,
+      "h": 535
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_153404_Espaço%20beleza",
+    "v": [
+     {
+      "src": "/img/vibra-marechal-tito/lazer-07-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   }
+  },
+  "vibra-mooca": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_170753_VIBRA%20MOOCA%20FACHADA",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-mooca/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_175053_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-01-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_175015_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-02-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_174933_Salão%20Gourmet%20e%20Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-03-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_174727_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_171425_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_171452_Pisicina",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-06-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_170839_FACHADA%202",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/fachada-01-960.webp",
+      "w": 960,
+      "h": 800
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260522_203726_Planta%2026m²",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/planta-01-960.webp",
+      "w": 960,
+      "h": 1052
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260522_203812_Planta%2037m²",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/planta-02-960.webp",
+      "w": 960,
+      "h": 766
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260522_203829_Planta%2037m²",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/planta-03-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260522_204020_Planta%2044m²",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/planta-04-960.webp",
+      "w": 960,
+      "h": 1203
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260602_163759_43%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/planta-05-960.webp",
+      "w": 960,
+      "h": 987
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251201_174550_Mini%20Mercado",
+    "v": [
+     {
+      "src": "/img/vibra-mooca/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  },
+  "vibra-nacoes-unidas": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_184836_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-nacoes-unidas/capa-1280.webp",
+      "w": 1121,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185454_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185541_Mini%20Mercado",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-02-960.webp",
+      "w": 960,
+      "h": 719
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185744_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-03-960.webp",
+      "w": 960,
+      "h": 598
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185817_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-04-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185833_Bicicletário",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-05-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185926_Espaço%20Gourmet/Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_184901_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/fachada-01-960.webp",
+      "w": 960,
+      "h": 959
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185302_27%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/planta-01-960.webp",
+      "w": 960,
+      "h": 1013
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185326_37%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/planta-02-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185348_40%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/planta-03-960.webp",
+      "w": 960,
+      "h": 880
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185406_43%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/planta-04-960.webp",
+      "w": 960,
+      "h": 819
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185425_44%20m²",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/planta-05-960.webp",
+      "w": 960,
+      "h": 652
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/250926_185941_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-nacoes-unidas/lazer-07-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   }
+  },
+  "vibra-origem-mooca": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_160144_VIBRA_FRG_FACHADA_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-origem-mooca/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_192510_VIBRA_FRG_SPORTBAR_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_192721_VIBRA_FRG_PLAYGROUND_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-02-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_193025_VIBRA_FRG_PISCINA_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_193154_VIBRA_FRG_PETPLACE_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_194702_VIBRA_FRG_PETCARE_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_194741_VIBRA_FRG_MINIMERCADO_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_195340_VIBRA_FRG_PORTARIA_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/fachada-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_195706_Captura_de_Tela_2026-08-20_a_s_16_57_02.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/planta-01-960.webp",
+      "w": 960,
+      "h": 470
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_195731_Captura_de_Tela_2026-08-20_a_s_16_57_19.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/planta-02-960.webp",
+      "w": 960,
+      "h": 452
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_195819_Captura_de_Tela_2026-08-20_a_s_16_58_01.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/planta-03-960.webp",
+      "w": 960,
+      "h": 435
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_195935_Captura_de_Tela_2026-08-20_a_s_16_58_45.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/planta-04-960.webp",
+      "w": 960,
+      "h": 472
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261014_212657_FRG-IMG-DC-0001_T10-R00_-_38m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/planta-05-960.webp",
+      "w": 960,
+      "h": 767
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260820_194855_VIBRA_FRG_GOURMET_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-origem-mooca/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  },
+  "vibra-paes-de-barros": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_095702_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/capa-640.webp",
+      "w": 640,
+      "h": 797
+     },
+     {
+      "src": "/img/vibra-paes-de-barros/capa-1280.webp",
+      "w": 1124,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_100412_Bicicletário",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-01-960.webp",
+      "w": 960,
+      "h": 536
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_155910_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_102017_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_160353_Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-04-960.webp",
+      "w": 960,
+      "h": 408
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_160533_Salão%20de%20Festa",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_160605_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-06-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260619_102736_Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/fachada-01-960.webp",
+      "w": 960,
+      "h": 613
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_173200_26m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-01-960.webp",
+      "w": 960,
+      "h": 1051
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_173232_37m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-02-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_173304_39m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-03-960.webp",
+      "w": 960,
+      "h": 1235
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_173714_40m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-04-960.webp",
+      "w": 960,
+      "h": 807
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_174520_43m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-05-960.webp",
+      "w": 960,
+      "h": 931
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_174934_44m²",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/planta-06-960.webp",
+      "w": 960,
+      "h": 987
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260617_160751_Espaço%20Gourmet",
+    "v": [
+     {
+      "src": "/img/vibra-paes-de-barros/lazer-07-960.webp",
+      "w": 960,
+      "h": 407
+     }
+    ]
+   }
+  },
+  "vibra-parapua": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251202_154334_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parapua/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-parque-vila-guilherme": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251127_165240_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-guilherme/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-parque-vila-prudente": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260206_095936_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/capa-640.webp",
+      "w": 640,
+      "h": 747
+     },
+     {
+      "src": "/img/vibra-parque-vila-prudente/capa-1280.webp",
+      "w": 1199,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152239_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152324_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152411_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152547_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152639_Pet%20Care",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152721_Pet%20Place",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_151944_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/fachada-01-960.webp",
+      "w": 960,
+      "h": 1152
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_145444_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-01-960.webp",
+      "w": 960,
+      "h": 1051
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_145548_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_145722_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_145802_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_145853_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-05-960.webp",
+      "w": 960,
+      "h": 987
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_150252_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-06-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_153223_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_150407_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-07-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260428_152126_Plantas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-08-960.webp",
+      "w": 960,
+      "h": 593
+     }
+    ]
+   },
+   "planta-09": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260903_194329_30m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-prudente/planta-09-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-parque-vila-sonia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162713_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/capa-640.webp",
+      "w": 640,
+      "h": 480
+     },
+     {
+      "src": "/img/vibra-parque-vila-sonia/capa-1280.webp",
+      "w": 1280,
+      "h": 961
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_161943_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162009_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162042_Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-03-960.webp",
+      "w": 960,
+      "h": 518
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162108_Salão%20de%20Festas",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-04-960.webp",
+      "w": 960,
+      "h": 422
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162132_Espaço%20Fitness",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162208_Espaço%20Gourmet",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-06-960.webp",
+      "w": 960,
+      "h": 517
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162737_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/fachada-01-960.webp",
+      "w": 960,
+      "h": 1129
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_161801_Planta%20%2041m²",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-01-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_161831_Planta%20%2026m²",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-02-960.webp",
+      "w": 960,
+      "h": 1051
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_161853_Planta%20%2034m²",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-03-960.webp",
+      "w": 960,
+      "h": 669
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_161916_Planta%20%2037m²",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-04-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162236_Implantação",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-05-960.webp",
+      "w": 960,
+      "h": 432
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260611_184506_Planta%20PQ%20Vila%20Sônia",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/planta-06-960.webp",
+      "w": 960,
+      "h": 755
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251211_162307_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-parque-vila-sonia/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-patriarca": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251202_145814_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-patriarca/capa-640.webp",
+      "w": 640,
+      "h": 360
+     }
+    ]
+   }
+  },
+  "vibra-penha": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_160153_FachadaPenha.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-penha/capa-640.webp",
+      "w": 640,
+      "h": 435
+     }
+    ]
+   }
+  },
+  "vibra-reserva-marajoara": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213510_DII-IMG-AR-0001-FAC-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/capa-640.webp",
+      "w": 640,
+      "h": 481
+     },
+     {
+      "src": "/img/vibra-reserva-marajoara/capa-1280.webp",
+      "w": 1280,
+      "h": 963
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_212807_DII-IMG-AR-0001-JOG-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-01-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_212926_DII-IMG-AR-0001-FES-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-02-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213026_DII-IMG-AR-0001-PIS-R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213146_DII-IMG-BR-0001-PEC-R03.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-04-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213253_DII-IMG-AR-0001-LUA-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213336_DII-IMG-AR-0001-FIT-R04.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-06-960.webp",
+      "w": 960,
+      "h": 240
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213614_DII-IMG-AR-0002-FAC-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/fachada-01-960.webp",
+      "w": 960,
+      "h": 960
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_214744_DII-IMG-BR-0001-IMP-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-01-960.webp",
+      "w": 960,
+      "h": 556
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193314_DII-IMG-TA-0001-F15-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-02-960.webp",
+      "w": 960,
+      "h": 1032
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193338_DII-IMG-TA-0001-F17-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-03-960.webp",
+      "w": 960,
+      "h": 864
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193417_DII-IMG-TC-0001-F02-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-04-960.webp",
+      "w": 960,
+      "h": 856
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193433_DII-IMG-TC-0001-F04-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-05-960.webp",
+      "w": 960,
+      "h": 571
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193456_DII-IMG-TC-0001-F11-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-06-960.webp",
+      "w": 960,
+      "h": 694
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260915_213830_DII-IMG-BR-0001-BEL-R05.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/lazer-07-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260923_193511_DII-IMG-TC-0001-F12-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-07-960.webp",
+      "w": 960,
+      "h": 694
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261014_211109_DII-IMG-TA-0001-F10-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-08-960.webp",
+      "w": 960,
+      "h": 668
+     }
+    ]
+   },
+   "planta-09": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261014_211426_DII-IMG-TA-0002-F04-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-09-960.webp",
+      "w": 960,
+      "h": 652
+     }
+    ]
+   },
+   "planta-10": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261015_181907_DII-IMG-TA-0001-F07-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-10-960.webp",
+      "w": 960,
+      "h": 767
+     }
+    ]
+   },
+   "planta-11": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261015_182240_DII-IMG-TC-0001-F08-R06.webp",
+    "v": [
+     {
+      "src": "/img/vibra-reserva-marajoara/planta-11-960.webp",
+      "w": 960,
+      "h": 631
+     }
+    ]
+   }
+  },
+  "vibra-rio-bonito": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_172823_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-rio-bonito/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_173435_Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174508_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-02-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174545_Brinquedoteca",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-03-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174627_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-04-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174705_Coworking",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-05-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174815_Salão%20de%20Festa",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-06-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_173255_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/fachada-01-960.webp",
+      "w": 960,
+      "h": 800
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_173604_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/planta-01-960.webp",
+      "w": 960,
+      "h": 669
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174202_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/planta-02-960.webp",
+      "w": 960,
+      "h": 1065
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174353_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/planta-03-960.webp",
+      "w": 960,
+      "h": 596
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260903_194910_PLANTA_MEIO_37M_-_OLV_III_JANELA_E_PORTA_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/planta-04-960.webp",
+      "w": 960,
+      "h": 767
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251212_174855_Fitness",
+    "v": [
+     {
+      "src": "/img/vibra-rio-bonito/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  },
+  "vibra-sabara": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260309_191750_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/capa-640.webp",
+      "w": 640,
+      "h": 640
+     },
+     {
+      "src": "/img/vibra-sabara/capa-1280.webp",
+      "w": 1080,
+      "h": 1080
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114541_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114607_Pisicna",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114626_Academia",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114647_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114711_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-05-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260525_114730_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-06-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260528_101331_37m2",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/planta-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260528_101356_38m2",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/planta-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260528_101417_39m2",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/planta-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260528_101435_39m2",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/planta-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260611_092828_Salão%20de%20Festa",
+    "v": [
+     {
+      "src": "/img/vibra-sabara/lazer-07-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "vibra-santa-cecilia": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_170132_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-santa-cecilia/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-santana": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_151406_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-santana/capa-640.webp",
+      "w": 640,
+      "h": 582
+     }
+    ]
+   }
+  },
+  "vibra-santo-amaro": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_172216_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-santo-amaro/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-veleiros": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_173859_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/capa-640.webp",
+      "w": 640,
+      "h": 533
+     },
+     {
+      "src": "/img/vibra-veleiros/capa-1280.webp",
+      "w": 1280,
+      "h": 1066
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174112_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174146_Churrasqueira",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-02-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174232_Salão%20de%20festas",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174315_Pet%20Place",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174423_Pet%20Care",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-05-960.webp",
+      "w": 960,
+      "h": 720
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174509_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-06-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_173931_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/fachada-01-960.webp",
+      "w": 960,
+      "h": 1001
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251117_173551_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/planta-01-960.webp",
+      "w": 960,
+      "h": 452
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251117_173756_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/planta-02-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/260612_154812_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/planta-03-960.webp",
+      "w": 960,
+      "h": 777
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251103_174538_Espaço%20Beleza",
+    "v": [
+     {
+      "src": "/img/vibra-veleiros/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  },
+  "vibra-vila-carrao": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251104_142519_Fachhada",
+    "v": [
+     {
+      "src": "/img/vibra-vila-carrao/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-vila-das-belezas": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251105_154834_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-vila-das-belezas/capa-640.webp",
+      "w": 640,
+      "h": 640
+     }
+    ]
+   }
+  },
+  "vibra-vila-ema": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230934_VIBRA_QTG_FACHADA_F4_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/capa-640.webp",
+      "w": 640,
+      "h": 591
+     },
+     {
+      "src": "/img/vibra-vila-ema/capa-1280.webp",
+      "w": 1280,
+      "h": 1182
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230741_VIBRA_QTG_BELEZA_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-01-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230818_VIBRA_QTG_BRINQUEDOTECA_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-02-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230843_VIBRA_QTG_CHURRASQUEIRA_F4_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-03-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230913_VIBRA_QTG_COWORKING_F1_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-04-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_230958_VIBRA_QTG_FESTAS_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-05-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_231018_VIBRA_QTG_FITNESS_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-06-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232948_VIBRA_QTG_PORTARIA_F4_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/fachada-01-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_231135_VIBRA_QTG_IMPLANTACAO_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-01-960.webp",
+      "w": 960,
+      "h": 705
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_231623_32m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-02-960.webp",
+      "w": 960,
+      "h": 694
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232037_planta_1350_1_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-03-960.webp",
+      "w": 960,
+      "h": 1200
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232106_36m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-04-960.webp",
+      "w": 960,
+      "h": 767
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232326_37m_Ventilac_a_o_natural_na_a_rea_de_servic_o.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-05-960.webp",
+      "w": 960,
+      "h": 776
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232356_37m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-06-960.webp",
+      "w": 960,
+      "h": 1202
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_231055_VIBRA_QTG_GOURMET_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/lazer-07-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232603_40m_-_a_rea_de_servic_o_com_ventilac_a_o_natural.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-07-960.webp",
+      "w": 960,
+      "h": 692
+     }
+    ]
+   },
+   "planta-08": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232649_40m_-_espac_o_para_closet_no_quarto_de_casal.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-08-960.webp",
+      "w": 960,
+      "h": 692
+     }
+    ]
+   },
+   "planta-09": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261123_232815_planta_1350.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-09-960.webp",
+      "w": 960,
+      "h": 1200
+     }
+    ]
+   },
+   "planta-10": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20261126_211552_24m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-ema/planta-10-960.webp",
+      "w": 472,
+      "h": 520
+     }
+    ]
+   }
+  },
+  "vibra-vila-guilherme": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_160316_FachadaVlGuilherme.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-vila-guilherme/capa-640.webp",
+      "w": 640,
+      "h": 490
+     }
+    ]
+   }
+  },
+  "vibra-vila-mascote": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/241126_163008_VILA%20MASCOTE%20FACHADA%20300DPI-min.jpg",
+    "v": [
+     {
+      "src": "/img/vibra-vila-mascote/capa-640.webp",
+      "w": 640,
+      "h": 880
+     }
+    ]
+   }
+  },
+  "vibra-vila-romana": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_155224_VIBRA_CLL_FACHADA_NOTURNA_OP1_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/capa-640.webp",
+      "w": 640,
+      "h": 800
+     },
+     {
+      "src": "/img/vibra-vila-romana/capa-1280.webp",
+      "w": 1120,
+      "h": 1400
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005044_VIBRA_CLL_BELEZA_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-01-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005136_VIBRA_CLL_CHURRASQUEIRA_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-02-960.webp",
+      "w": 960,
+      "h": 720
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005334_VIBRA_CLL_PISCINA_F3_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005422_VIBRA_CLL_FITNESS_OP7_F5_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-04-960.webp",
+      "w": 960,
+      "h": 541
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005504_VIBRA_CLL_SPORTBAR_F4_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-05-960.webp",
+      "w": 960,
+      "h": 547
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005644_VIBRA_CLL_PLAYGROUND_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-06-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_154924_24.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-01-960.webp",
+      "w": 960,
+      "h": 1000
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_155405_27.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-02-960.webp",
+      "w": 960,
+      "h": 1051
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260818_164550_CLL-IMG-DC-0001_T18-R00.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-03-960.webp",
+      "w": 960,
+      "h": 752
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_155707_37.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-04-960.webp",
+      "w": 960,
+      "h": 804
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260804_155820_42m_.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-05-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260805_121808_Captura_de_Tela_2026-08-05_a_s_09_17_55.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-06-960.webp",
+      "w": 960,
+      "h": 829
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260803_005737_VIBRA_CLL_FESTAS_F2_BR.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/lazer-07-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "planta-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/20260805_121835_Captura_de_Tela_2026-08-05_a_s_09_18_30.webp",
+    "v": [
+     {
+      "src": "/img/vibra-vila-romana/planta-07-960.webp",
+      "w": 960,
+      "h": 829
+     }
+    ]
+   }
+  },
+  "vibra-vista-butanta": {
+   "capa": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162317_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/capa-640.webp",
+      "w": 640,
+      "h": 533
+     },
+     {
+      "src": "/img/vibra-vista-butanta/capa-1280.webp",
+      "w": 1280,
+      "h": 1066
+     }
+    ]
+   },
+   "lazer-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163134_Portaria",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-01-960.webp",
+      "w": 960,
+      "h": 538
+     }
+    ]
+   },
+   "lazer-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163520_Playground",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-02-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163552_Piscina",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-03-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163631_Pet%20Place",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-04-960.webp",
+      "w": 960,
+      "h": 540
+     }
+    ]
+   },
+   "lazer-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163706_Pet%20Care",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-05-960.webp",
+      "w": 960,
+      "h": 537
+     }
+    ]
+   },
+   "lazer-06": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163738_Minimercado",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-06-960.webp",
+      "w": 960,
+      "h": 560
+     }
+    ]
+   },
+   "fachada-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162400_Fachada",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/fachada-01-960.webp",
+      "w": 960,
+      "h": 1280
+     }
+    ]
+   },
+   "planta-01": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162742_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/planta-01-960.webp",
+      "w": 960,
+      "h": 873
+     }
+    ]
+   },
+   "planta-02": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162825_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/planta-02-960.webp",
+      "w": 960,
+      "h": 768
+     }
+    ]
+   },
+   "planta-03": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162853_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/planta-03-960.webp",
+      "w": 960,
+      "h": 669
+     }
+    ]
+   },
+   "planta-04": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162917_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/planta-04-960.webp",
+      "w": 960,
+      "h": 1013
+     }
+    ]
+   },
+   "planta-05": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_162950_Planta",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/planta-05-960.webp",
+      "w": 960,
+      "h": 1115
+     }
+    ]
+   },
+   "lazer-07": {
+    "url": "https://gruponortiss1.blob.core.windows.net/portal-corretor/251124_163819_Salão%20de%20Jogos",
+    "v": [
+     {
+      "src": "/img/vibra-vista-butanta/lazer-07-960.webp",
+      "w": 960,
+      "h": 539
+     }
+    ]
+   }
+  }
+ },
+ "falhas": []
+}
