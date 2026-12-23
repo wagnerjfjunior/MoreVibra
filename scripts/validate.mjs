@@ -3,7 +3,7 @@ import fs from "node:fs"; import path from "node:path";
 const E = JSON.parse(fs.readFileSync("data/empreendimentos.json")), C = JSON.parse(fs.readFileSync("site.config.json")), err = [];
 const anda = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(f => f.isDirectory() ? anda(path.join(d, f.name)) : [path.join(d, f.name)]);
 const P = anda("dist").filter(f => f.endsWith(".html")), tit = new Map(), des = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
-const PROIBIDOS = [/vibraresidencial\.com\.br/, /blob\.core\.windows/, /GTM-MHBH3GP|G-Q55V8X1X3Y|AW-724629889|AW-482026365|616291712486268|2614420589848/, /tegra/i, /GTM-PGCR4R47/, /\b(undefined|NaN|null null)\b/, /href="[^"]*(google\.com\/maps\/search)/];
+const PROIBIDOS = [/(?<!more)vibraresidencial\.com\.br/, /blob\.core\.windows/, /GTM-MHBH3GP|G-Q55V8X1X3Y|AW-724629889|AW-482026365|616291712486268|2614420589848/, /tegra/i, /GTM-PGCR4R47/, /\b(undefined|NaN|null null)\b/, /href="[^"]*(google\.com\/maps\/search)/];
 for (const f of P) {
   const h = fs.readFileSync(f, "utf8"), e = m => err.push(`${f}: ${m}`);
   if ((h.match(/<h1[ >]/g) || []).length !== 1) e("deve ter um H1");
