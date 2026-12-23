@@ -1,7 +1,7 @@
 {
   "_leia": "Fonte única de identidade, canal e medição. null = não configurado: o recurso fica desligado, nunca simulado.",
   "publicado": false,
-  "dominio": "https://morevibra.vercel.app",
+  "dominio": "https://www.morevibraresidencial.com.br",
   "nome": "MoreVibra",
   "corretor": { "nome": null, "creci": null, "imobiliaria": null, "telefone": null, "whatsapp": null },
   "privacidade": { "controlador": null, "email": null },

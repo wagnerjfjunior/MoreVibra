@@ -21,4 +21,5 @@ Portal independente de corretagem com os empreendimentos Vibra em São Paulo, no
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-23: domínio canônico definido: www.morevibraresidencial.com.br (sem www redireciona 308).
 - 2026-12-23: primeira versão. 61 empreendimentos, 3 regiões, filtro por renda, plantas, consentimento, contrato Greenn e portão de validação.
