@@ -14,7 +14,7 @@ def cap(t):
     small = {'de','do','da','dos','das','e','em','com'}
     if t.isupper() or t.islower(): t = ' '.join(w if i and w in small else w[:1].upper()+w[1:] for i, w in enumerate(t.lower().split()))
     t = re.sub(r'(?<=\w)-([a-zà-ú])', lambda x: '-' + x[1].upper(), t)
-    for a, b in (('Espaco','Espaço'),('Salao','Salão'),('Implantacao','Implantação'),('Fachhada','Fachada'),('Petcare','Pet care'),('PetCare','Pet care'),('PetPlace','Pet place'),('Sportbar','Sport bar')): t = t.replace(a, b)
+    for a, b in (('Espaco','Espaço'),('Minucupal Integrado Ae','Municipal Integrado'),('Salao','Salão'),('Implantacao','Implantação'),('Fachhada','Fachada'),('Petcare','Pet care'),('PetCare','Pet care'),('PetPlace','Pet place'),('Sportbar','Sport bar')): t = t.replace(a, b)
     return t
 def dinheiro(t): return float(t.replace('.', '')) if t else None
 out = []

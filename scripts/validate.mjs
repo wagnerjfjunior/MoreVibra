@@ -3,13 +3,13 @@ import fs from "node:fs"; import path from "node:path";
 const E = JSON.parse(fs.readFileSync("data/empreendimentos.json")), C = JSON.parse(fs.readFileSync("site.config.json")), err = [];
 const anda = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(f => f.isDirectory() ? anda(path.join(d, f.name)) : [path.join(d, f.name)]);
 const P = anda("dist").filter(f => f.endsWith(".html")), tit = new Map(), des = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
-const PROIBIDOS = [/(?<!more)vibraresidencial\.com\.br/, /blob\.core\.windows/, /GTM-MHBH3GP|G-Q55V8X1X3Y|AW-724629889|AW-482026365|616291712486268|2614420589848/, /tegra/i, /GTM-PGCR4R47/, /\b(undefined|NaN|null null)\b/, /href="[^"]*(google\.com\/maps\/search)/];
+const PROIBIDOS = [/(?<!more)vibraresidencial\.com\.br/, /blob\.core\.windows/, /GTM-MHBH3GP|G-Q55V8X1X3Y|AW-724629889|AW-482026365|616291712486268|2614420589848/, /\btegra|moretegra/i, /GTM-PGCR4R47/, /\b(undefined|NaN|null null)\b/, /href="[^"]*(google\.com\/maps\/search)/];
 for (const f of P) {
   const h = fs.readFileSync(f, "utf8"), e = m => err.push(`${f}: ${m}`);
   if ((h.match(/<h1[ >]/g) || []).length !== 1) e("deve ter um H1");
   const t = h.match(/<title>(.*?)<\/title>/)[1]; if (tit.has(t)) e("título repetido em " + tit.get(t)); tit.set(t, f);
   for (const r of PROIBIDOS) { const m = h.match(r); if (m) e("conteúdo proibido: " + m[0]); }
-  if (!C.publicado && !h.includes('content="noindex,nofollow"')) e("sem noindex em homologação");
+  if (!C.indexar && !h.includes('content="noindex,nofollow"')) e("sem noindex em homologação");
   for (const [, u] of h.matchAll(/(?:href|src|srcset)="(\/[^"#?]*)/g)) if (!fs.existsSync("dist" + u + (u.endsWith("/") ? "index.html" : ""))) e("link quebrado " + u);
   for (const [, a] of h.matchAll(/href="#([^"]+)"/g)) if (!h.includes(`id="${a}"`)) e("âncora sem destino #" + a);
   for (const [i] of h.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(i) || !/ width="\d+"/.test(i)) e("img sem alt ou dimensão");
@@ -27,7 +27,9 @@ for (const x of E) {
   if (x.vendido && /id="valores"/.test(h)) e("bloco de valores em esgotado");
   if (!/<picture>/.test(h)) e("sem capa");
 }
-if (C.publicado) for (const [k, v] of Object.entries({ "corretor.nome": C.corretor.nome, "corretor.creci": C.corretor.creci, "corretor.telefone": C.corretor.telefone, "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "privacidade.email": C.privacidade.email })) if (!v) err.push(`publicado=true exige ${k}`);
+if (C.formulario_ativo) for (const [k, v] of Object.entries({ "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "privacidade.email": C.privacidade.email })) if (!v) err.push(`formulario_ativo=true exige ${k}`);
+if (C.indexar) for (const [k, v] of Object.entries({ formulario_ativo: C.formulario_ativo, "corretor.nome": C.corretor.nome, "corretor.creci": C.corretor.creci })) if (!v) err.push(`indexar=true exige ${k}`);
+for (const f of P) { const h = fs.readFileSync(f, "utf8"); if (h.includes('id="lead"')) for (const o of C.rendas) if (!h.includes(`<option>${o}</option>`)) err.push(`${f}: falta a faixa ${o}`); }
 if (C.habitacao.vigencia !== String(new Date().getFullYear())) console.warn(`AVISO: limites HIS/HMP são de ${C.habitacao.vigencia}; revisar o decreto do ano.`);
 if (err.length) { console.error(err.slice(0, 40).join("\n") + `\n${err.length} erro(s)`); process.exit(1); }
 console.log(`validate: ${P.length} páginas, ${tit.size} títulos únicos, 0 erros`);

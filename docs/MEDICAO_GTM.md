@@ -17,3 +17,6 @@ Leitura do contêiner público GTM-MHBH3GP em 23/12/2026. Serve de referência d
 Conversão principal: só `mv_lead_success`, emitido em `/obrigado/` depois do ACK da Greenn. No GTM: `mv_lead_success` → GA4 `generate_lead`.
 
 O GTM só é baixado após o aceite. `ad_user_data` fica negado: enviar e-mail ou telefone às plataformas exige aceite próprio, ainda não implementado.
+
+## Contêiner GTM-5ZBCMZTK (25/12/2026)
+GA4 G-ESX9CLGCTV. Uma tag do Google (dispara em `mv_page_view`, que gera o page_view) e seis eventos. Todas exigem `analytics_storage`. Nenhum evento leva nome, e-mail, telefone ou renda.

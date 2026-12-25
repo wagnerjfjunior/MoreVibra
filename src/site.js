@@ -17,9 +17,10 @@
     carregado = true;
     gtag("consent", "update", { ad_storage: "granted", ad_user_data: "denied", ad_personalization: "granted", analytics_storage: "granted" });
     guardarToque();
+    /* gtm.js primeiro: a tag do Google inicia antes dos eventos que estavam na fila. */
+    if (C.gtm) w.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
     fila.splice(0).forEach(function (e) { w.dataLayer.push(e); });
     if (!C.gtm) return;
-    w.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
     var s = d.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(C.gtm); d.head.appendChild(s);
   }
   function evento(nome, x) {
@@ -50,8 +51,9 @@
     t.landing_page = location.pathname; gravar("sessionStorage", TOQUE, t);
   }
 
-  evento("mv_page_view");
+  /* carregar antes: no retorno de quem já aceitou, o aceite chega ao GTM antes do primeiro evento. */
   carregar();
+  evento("mv_page_view");
   d.addEventListener("click", function (e) {
     var a = e.target.closest("[data-intent]"); if (!a) return;
     evento("mv_intent", { intent_type: a.dataset.intent, placement: a.dataset.local || "page" });
@@ -129,13 +131,15 @@
     if (nome.length < 3) return falha(f.elements.nome, "Escreva seu nome completo.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return falha(f.elements.email, "Confira o e-mail: falta algo no endereço.");
     if (!t) return falha(tel, pais.value === "BR" ? "Confira o telefone: use DDD e número." : "Comece o número com + e o código do país.");
+    var renda = f.elements.renda;
+    if (!renda.value) return falha(renda, "Escolha a faixa de renda. Se preferir, marque “Não informar”.");
     evento("mv_form_submit_attempt");
     var G = C.greenn || {};
     if (!G.form_id || C.hosts.indexOf(location.hostname) < 0) { ok.textContent = "Dados conferidos. O envio ainda não está ativo neste endereço."; return; }
     travado = true; bt.disabled = true; bt.textContent = "Enviando...";
     var ac = new AbortController(), to = setTimeout(function () { ac.abort(); }, 15000), p = new FormData(), projeto = html.nome || "MoreVibra";
     p.append("tenant_id", G.tenant_id); p.append("form_id", G.form_id); p.append("title", G.title); p.append("nome", nome); p.append("email", email); p.append("telefone", t);
-    p.append("project_name", projeto); p.append("texto-livre", [projeto, f.elements.renda && f.elements.renda.value, f.dataset.nota].filter(Boolean).join(" | "));
+    p.append("project_name", projeto); p.append("renda", renda.value); if (f.dataset.nota) p.append("intent_type", f.dataset.nota);
     var id = w.crypto && crypto.randomUUID ? crypto.randomUUID() : String(Date.now());
     if (permitido()) { p.append("event_id", id); p.append("conversion_page", location.pathname); var tq = ler("sessionStorage", TOQUE) || {}; Object.keys(tq).forEach(function (k) { p.append(k, tq[k]); }); }
     try {
@@ -143,7 +147,7 @@
       if (!r.ok) throw new Error("http");
       var corpo = null; try { corpo = await r.json(); } catch (e) {}
       if (r.status !== 200 || !ack(corpo, { form: Number(G.form_id), nome: nome, email: email, tel: t })) {
-        falha(null, "Não conseguimos confirmar o recebimento. Para não duplicar seu cadastro, não vamos reenviar sozinhos. Fale com a gente pelo telefone do rodapé."); bt.textContent = "Envio não confirmado"; return;
+        falha(null, "Não conseguimos confirmar o recebimento. Para não duplicar seu cadastro, não vamos reenviar sozinhos. Tente de novo mais tarde."); bt.textContent = "Envio não confirmado"; return;
       }
       gravar("sessionStorage", LEAD, { em: Date.now(), projeto: projeto, id: id }); location.assign("/obrigado/");
     } catch (e) {
