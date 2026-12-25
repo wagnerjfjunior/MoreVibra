@@ -8,7 +8,7 @@
   var V = 1, N = "not_applicable";
   var ENUMS = Object.freeze({
     section_target: ["portfolio", "project", "projects", "region", "guide"],
-    placement: ["header_nav", "hero", "content", "floating", "footer", "form_49"],
+    placement: ["header_nav", "hero", "content", "floating", "footer", "form_49", "whatsapp_modal"],
     component_type: ["not_applicable", "logo", "navigation", "area_selector", "gallery", "floorplan", "siteplan", "faq"],
     intent_type: ["whatsapp_contact", "request_conditions", "request_project_conditions", "request_plan", "request_location"]
   });
@@ -108,25 +108,31 @@
   }
 
   // Formulário: lê só o enum de projeto (nunca valores digitados).
-  function formEl(t) { return t && t.closest ? t.closest("#mv-lead-form") : null; }
+  function formEl(t) { return t && t.closest ? t.closest("#mv-lead-form,#mv-wag-form") : null; }
   function formProject() {
     var f = d.getElementById("mv-lead-form"); if (!f) return "";
-    var sel = f.querySelector('select[name="project"]');
+    var sel = f.querySelector('[name="project"]');
     return (sel && sel.value) || f.getAttribute("data-project") || "";
   }
   var started = (typeof WeakSet === "function") ? new WeakSet() : { has: function () { return false; }, add: function () {} };
   var FORM = { contact_channel: "form", form_provider: "greenn", form_id: 49, form_name: "MoreVibra", placement: "form_49" };
-  function formCtx() { var o = { project_name: proj(formProject()) }; for (var k in FORM) o[k] = FORM[k]; return o; }
-  function start(f) { if (!f || started.has(f)) return; started.add(f); emit("mv_form_start", "intent", formCtx()); }
+  function formCtx(f) {
+    var wa = f.id === "mv-wag-form", o = { project_name: proj(wa ? pageMeta().product_identity : formProject()) };
+    for (var k in FORM) o[k] = FORM[k];
+    if (wa) o.placement = "whatsapp_modal";
+    return o;
+  }
+  function start(f) { if (!f || started.has(f)) return; started.add(f); emit("mv_form_start", "intent", formCtx(f)); }
   function onFieldInteraction(e) {
     var t = el(e.target); if (!t || !ok()) return;
     // O modal chama focus() ao abrir, inclusive no timer. Não contar esse foco como início.
+    if (e.type === "focusin" && t.closest && t.closest("#mv-wag-form")) return;
     if (t.matches && t.matches('input:not([type="hidden"]):not([name="website"]),select,textarea')) start(formEl(t));
   }
   function onSubmit(e) {
     var f = formEl(el(e.target)); if (!f || !ok()) return;
     start(f);
-    emit("mv_form_submit_attempt", "intent", formCtx());
+    emit("mv_form_submit_attempt", "intent", formCtx(f));
   }
   // mv_lead_success: SÓ na rota /obrigado/, a partir do marcador consumido (snapshot imutável, não PII).
   // Nunca relê o formulário. snap = { project, page_identity, product_identity, lang } já validado.
