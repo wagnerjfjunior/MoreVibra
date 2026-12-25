@@ -23,3 +23,9 @@ Base: JDP V7 (base de importação definida em 12/12/2026), com os acréscimos d
 
 ## Origem do lead
 Sempre vão à Greenn: `project_name` (empreendimento ou página), `form_placement` (`form_49` ou `whatsapp_modal`) e `intent_type` (motivo ou botão clicado). UTMs, página de entrada, IDs do GA4 e cliques de anúncio só vão com o aceite correspondente.
+
+## Meta: Pixel no navegador e gateway no servidor (pronto, desligado)
+- `src/runtime/gateway-meta.js` veio do MoreTegra. O mesmo `event_id` vai para o Pixel (`eventID`, no GTM) e para o gateway; a Meta conta uma vez só.
+- PageView, ViewContent (página de empreendimento), Contact (WhatsApp) e Lead (só em `/obrigado/`, depois da confirmação da Greenn).
+- Aceite dado antes de o aviso citar a Meta não vale para ela: o banner volta e nada é enviado até a pessoa confirmar.
+- O ID do Pixel não entra neste repositório: fica no GTM e no segredo do gateway.

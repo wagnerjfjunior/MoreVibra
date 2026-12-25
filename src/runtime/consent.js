@@ -46,12 +46,15 @@
   try { w.localStorage.removeItem("mv.consent.v1"); } catch (e) {}
   try { w.sessionStorage.removeItem("mv.toque.v1"); w.sessionStorage.removeItem("mv.lead.pending.v1"); } catch (e) {}
 
+  // Aviso que cita a Meta: só existe com a Meta ligada no config. Marketing aceito antes dele não libera a Meta,
+  // e o aceite de e-mail/telefone (UPD) dado só para o Google também não vale para os dois.
+  var META = !!(C.gateway && C.gateway.key), UPDN = META ? 3 : 2;
   function parse(raw) {
     try {
       var p = JSON.parse(raw);
       if (!p || p.version !== 3 || typeof p.analytics !== "boolean" || typeof p.marketing !== "boolean" || !Number.isSafeInteger(p.savedAt) || !Number.isSafeInteger(p.expiresAt)) return null;
       if (p.savedAt > Date.now() || p.expiresAt !== p.savedAt + TTL || p.expiresAt <= Date.now()) return null;
-      return { version: 3, analytics: p.analytics, marketing: p.marketing, upd: p.updNotice===2 && p.upd===true && p.analytics && p.marketing, updNotice:p.updNotice===2?2:0, originNotice:p.originNotice===1?1:0, savedAt: p.savedAt, expiresAt: p.expiresAt };
+      return { version: 3, analytics: p.analytics, marketing: p.marketing, upd: p.updNotice===UPDN && p.upd===true && p.analytics && p.marketing, updNotice:p.updNotice===UPDN?UPDN:0, metaNotice:p.metaNotice===1?1:0, originNotice:p.originNotice===1?1:0, savedAt: p.savedAt, expiresAt: p.expiresAt };
     } catch (e) { return null; }
   }
   // Tombstone de revogação (sessionStorage, só reduz permissões): usado quando não dá para regravar nem apagar
@@ -70,10 +73,10 @@
   function read() {
     var r; try { r = parse(w.localStorage.getItem(KEY)); } catch (e) { return null; }
     var t = r && tomb();
-    if (t && r.savedAt <= t.at) r = { version: 3, analytics: r.analytics && t.analytics, marketing: r.marketing && t.marketing, upd:!!(r.upd && t.upd===true && t.analytics && t.marketing), updNotice:r.updNotice, originNotice:r.originNotice, savedAt: r.savedAt, expiresAt: r.expiresAt };
+    if (t && r.savedAt <= t.at) r = { version: 3, analytics: r.analytics && t.analytics, marketing: r.marketing && t.marketing, upd:!!(r.upd && t.upd===true && t.analytics && t.marketing), updNotice:r.updNotice, metaNotice:r.metaNotice, originNotice:r.originNotice, savedAt: r.savedAt, expiresAt: r.expiresAt };
     return r;
   }
-  function allowed(kind) { return !!(live && state && state[kind] === true); }
+  function allowed(kind) { if (kind === "meta") return !!(META && live && state && state.marketing === true && state.metaNotice === 1); return !!(live && state && state[kind] === true); }
 
   // Domínios candidatos para apagar cookies. Nunca usa slice(-2): em .com.br isso seria o sufixo público.
   function cookieDomains(host) {
@@ -172,7 +175,7 @@
 
   // Aviso de origem (23/12/2026): aceite anterior a ele segue valendo para análise e anúncios, mas não libera a origem
   // da visita na Green Sales (attribution.js). O banner volta, com a novidade em destaque, até nova escolha.
-  function staleNotice(p) { return !!p && (p.analytics || p.marketing) && p.originNotice !== 1; }
+  function staleNotice(p) { return !!p && (p.analytics || p.marketing) && (p.originNotice !== 1 || (META && p.marketing && p.metaNotice !== 1)); }
   function syncUPDPreference() {
     if (!ui) return;
     var a=ui.querySelector("[data-mv-analytics]"), m=ui.querySelector("[data-mv-marketing]"), u=ui.querySelector("[data-mv-upd]");
@@ -200,7 +203,7 @@
   }
   function save(analytics, marketing, upd) {
     var prior = state, now = Date.now();
-    var p = { version: 3, analytics: analytics === true, marketing: marketing === true, upd:upd===true&&analytics===true&&marketing===true, updNotice:2, originNotice:1, savedAt: now, expiresAt: now + TTL };
+    var p = { version: 3, analytics: analytics === true, marketing: marketing === true, upd:upd===true&&analytics===true&&marketing===true, updNotice:UPDN, metaNotice:META?1:0, originNotice:1, savedAt: now, expiresAt: now + TTL };
     var persisted = false;
     try { w.localStorage.setItem(KEY, JSON.stringify(p)); persisted = true; } catch (e) {}
     var revoked = !!prior && ((prior.analytics && !p.analytics) || (prior.marketing && !p.marketing) || (prior.upd && !p.upd));

@@ -190,6 +190,7 @@
             try {
               var binding = w.MVLeadMarker.takeWrittenBinding(snap);
               if (binding && w.MVUPD && updAccepted) await w.MVUPD.stage({ ack: true, binding: binding, email: email, phone: tel, consentAtSubmit: true });
+              if (w.MVGW && updAccepted) await w.MVGW.stage({ ack: true, email: email, phone: tel, consentAtSubmit: true });
             } catch (_) {}
             w.location.assign(THANKS);
             return;
