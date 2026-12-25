@@ -36,6 +36,11 @@ with P() as p:
     t = [q for q in c.pages if '/obrigado/' in q.url]; ok('passou por /obrigado/ com conversão única', bool(t) and nomes(t[0]).count('mv_lead_success') == 1, [q.url for q in c.pages]);
     if t: s = [x for x in evs(t[0]) if x['event'] == 'mv_lead_success'][0]; print('    ', s); ok('lead sem dado pessoal', not re.search('ana|exemplo|9123', json.dumps(s), re.I) and s['project_name'] == 'Vibra Lapa')
     ok('sem erro de script', not e['err'], e['err'])
+    # funil: início e tentativa levam o empreendimento, no formulário e no modal (ACK inválido mantém a página)
+    c, g, e = ctx(b, False); g.goto(H + '/empreendimentos/vibra-belenzinho/'); g.click('[data-mv-accept]'); modal(g); g.wait_for_timeout(800)
+    f = {x['event']: (x.get('project_name'), x.get('placement')) for x in evs(g)}; ok('funil do modal', f.get('mv_form_start') == f.get('mv_form_submit_attempt') == ('Vibra Belenzinho', 'whatsapp_modal'), f)
+    c, g, e = ctx(b, False); g.goto(H + '/empreendimentos/vibra-belenzinho/'); g.click('[data-mv-accept]'); g.fill('#l-nome', 'Ana Teste'); g.fill('#l-tel', '11912345678'); g.fill('#l-mail', 'ana@exemplo.com'); g.select_option('#l-renda', index=2); g.click('#mv-lead-form button[type=submit]'); g.wait_for_timeout(800)
+    f = {x['event']: (x.get('project_name'), x.get('placement')) for x in evs(g)}; ok('funil do formulário', f.get('mv_form_start') == f.get('mv_form_submit_attempt') == ('Vibra Belenzinho', 'form_49'), f)
     # página geral + formulário + recusa de cookies
     c, g, e = ctx(b, viewport={'width': 390, 'height': 844}); g.goto(H + '/minha-casa-minha-vida/?gclid=zzz'); g.click('[data-mv-reject]'); g.fill('#l-nome', 'Ana Teste'); g.fill('#l-tel', '(11) 91234-5678'); g.fill('#l-mail', 'ana@exemplo.com')
     g.click('#mv-lead-form button[type=submit]'); ok('renda obrigatória', 'renda' in g.inner_text('#mv-lead-form .form-msg') and not e['posts'], g.inner_text('#mv-lead-form .form-msg')); g.select_option('#l-renda', 'Não informar'); g.click('#mv-lead-form button[type=submit]'); g.wait_for_url('**/obrigado/'); g.wait_for_timeout(400); d = e['posts'][0]
