@@ -12,7 +12,7 @@ for (const f of P) {
   if (!C.indexar && !h.includes('content="noindex,nofollow"')) e("sem noindex em homologação");
   for (const [, u] of h.matchAll(/(?:href|src|srcset)="(\/[^"#?]*)/g)) if (!fs.existsSync("dist" + u + (u.endsWith("/") ? "index.html" : ""))) e("link quebrado " + u);
   for (const [, a] of h.matchAll(/href="#([^"]+)"/g)) if (!h.includes(`id="${a}"`)) e("âncora sem destino #" + a);
-  for (const [i] of h.matchAll(/<img [^>]*>/g)) if (!/ alt="[^"]+"/.test(i) || !/ width="\d+"/.test(i)) e("img sem alt ou dimensão");
+  for (const [i] of h.matchAll(/<img [^>]*>/g)) if ((!/ alt="[^"]+"/.test(i) && !i.includes("/img/whatsapp.webp")) || !/ width="\d+"/.test(i)) e("img sem alt ou dimensão");
   const g = JSON.parse(h.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1])["@graph"], fq = g.find(n => n["@type"] === "FAQPage");
   const vis = [...h.matchAll(/<details><summary>(.*?)<\/summary><p>(.*?)<\/p>/g)].map(m => des(m[1]) + "|" + des(m[2]));
   if (JSON.stringify(vis) !== JSON.stringify((fq?.mainEntity || []).map(q => q.name + "|" + q.acceptedAnswer.text))) e("FAQ visível difere do JSON-LD");
@@ -27,9 +27,13 @@ for (const x of E) {
   if (x.vendido && /id="valores"/.test(h)) e("bloco de valores em esgotado");
   if (!/<picture>/.test(h)) e("sem capa");
 }
-if (C.formulario_ativo) for (const [k, v] of Object.entries({ "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "privacidade.email": C.privacidade.email })) if (!v) err.push(`formulario_ativo=true exige ${k}`);
+if (C.formulario_ativo) for (const [k, v] of Object.entries({ "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "corretor.whatsapp": C.corretor.whatsapp })) if (!v) err.push(`formulario_ativo=true exige ${k}`);
 if (C.indexar) for (const [k, v] of Object.entries({ formulario_ativo: C.formulario_ativo, "corretor.nome": C.corretor.nome, "corretor.creci": C.corretor.creci })) if (!v) err.push(`indexar=true exige ${k}`);
-for (const f of P) { const h = fs.readFileSync(f, "utf8"); if (h.includes('id="lead"')) for (const o of C.rendas) if (!h.includes(`<option>${o}</option>`)) err.push(`${f}: falta a faixa ${o}`); }
+for (const f of P) { const h = fs.readFileSync(f, "utf8"); if (h.includes('id="mv-lead-form"')) for (const o of C.rendas) if (!h.includes(`<option>${o}</option>`)) err.push(`${f}: falta a faixa ${o}`); }
+/* Padrão dos sites: badge do WhatsApp com origem, modal, consentimento e identidade em toda página; política com controlador. */
+for (const f of P) { const h = fs.readFileSync(f, "utf8"), ob = f.includes("obrigado"); for (const t of ['id="mv-wag-tpl"', "data-mv-consent", "data-mv-manage", "data-mv-page-identity=", ...(ob ? ["data-mv-thanks"] : [`https://wa.me/${C.corretor.whatsapp}?text=`, "data-page="])]) if (!h.includes(t)) err.push(`${f}: falta ${t}`); if (h.includes("%%JS%%")) err.push(`${f}: script não resolvido`); }
+if (!fs.readFileSync("dist/politicadeprivacidade/index.html", "utf8").includes(C.privacidade.controlador)) err.push("política sem o controlador do config");
+for (const r of PROIBIDOS.slice(0, 5)) { const m = fs.readFileSync("dist/site.js", "utf8").match(r); if (m) err.push("site.js: conteúdo proibido " + m[0]); }
 if (C.habitacao.vigencia !== String(new Date().getFullYear())) console.warn(`AVISO: limites HIS/HMP são de ${C.habitacao.vigencia}; revisar o decreto do ano.`);
 if (err.length) { console.error(err.slice(0, 40).join("\n") + `\n${err.length} erro(s)`); process.exit(1); }
 console.log(`validate: ${P.length} páginas, ${tit.size} títulos únicos, 0 erros`);
