@@ -21,7 +21,13 @@
   "medicao": {
     "gtm": "GTM-5ZBCMZTK",
     "ga4": "G-ESX9CLGCTV",
-    "clarity": "zyp8p3nj51"
+    "clarity": "zyp8p3nj51",
+    "gateway": {
+      "ativo": false,
+      "endpoint": "https://t.morevibraresidencial.com.br/v1/browser-events",
+      "project": "mv",
+      "key": "pk_mv_FM3j6OZArcPIS87Vno9ND4XW"
+    }
   },
   "habitacao": {
     "norma": "Decreto Municipal 64.895/2026",
