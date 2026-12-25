@@ -1,0 +1,84 @@
+{
+  "_leia": "Fonte única de identidade, canal e medição. null = não configurado: o recurso fica desligado, nunca simulado.",
+  "indexar": false,
+  "formulario_ativo": false,
+  "dominio": "https://www.morevibraresidencial.com.br",
+  "nome": "MoreVibra",
+  "corretor": {
+    "nome": null,
+    "creci": null,
+    "imobiliaria": null,
+    "telefone": null,
+    "whatsapp": null
+  },
+  "privacidade": {
+    "controlador": null,
+    "email": null
+  },
+  "greenn": {
+    "endpoint": "https://back.gdigital.com.br/form/register",
+    "tenant_id": "313",
+    "form_id": "49",
+    "title": "MoreVibra"
+  },
+  "medicao": {
+    "gtm": "GTM-5ZBCMZTK",
+    "ga4": "G-ESX9CLGCTV"
+  },
+  "habitacao": {
+    "norma": "Decreto Municipal 64.895/2026",
+    "vigencia": "2026",
+    "HIS-1": {
+      "renda": 4863,
+      "percapita": 810.5,
+      "preco": 276102.2
+    },
+    "HIS-2": {
+      "renda": 9726,
+      "percapita": 1621,
+      "preco": 383636.74
+    },
+    "HMP": {
+      "renda": 16210,
+      "percapita": 2431.5,
+      "preco": 537672.71
+    }
+  },
+  "rendas": [
+    "Abaixo de R$ 2.200",
+    "De R$ 2.200 a R$ 2.850",
+    "De R$ 2.850 a R$ 4.000",
+    "De R$ 4.000 a R$ 5.700",
+    "De R$ 5.700 a R$ 7.000",
+    "De R$ 7.000 a R$ 10.000",
+    "Acima de R$ 10.000",
+    "Não informar"
+  ],
+  "mcmv": {
+    "norma": "Portaria MCID nº 333/2026",
+    "conferido": "2026-12-25",
+    "subsidio": 55000,
+    "faixas": [
+      [
+        "Faixa 1",
+        3200,
+        275000
+      ],
+      [
+        "Faixa 2",
+        5000,
+        275000
+      ],
+      [
+        "Faixa 3",
+        9600,
+        400000
+      ],
+      [
+        "Faixa 4",
+        13000,
+        600000
+      ]
+    ]
+  }
+}
