@@ -1,29 +1,27 @@
 {
   "_leia": "Fonte única de identidade, canal e medição. null = não configurado: o recurso fica desligado, nunca simulado.",
-  "indexar": false,
-  "formulario_ativo": false,
+  "indexar": true,
+  "formulario_ativo": true,
   "dominio": "https://www.morevibraresidencial.com.br",
   "nome": "MoreVibra",
   "corretor": {
-    "nome": null,
-    "creci": null,
-    "imobiliaria": null,
-    "telefone": null,
-    "whatsapp": null
+    "nome": "Wagner",
+    "creci": "297.586-F",
+    "whatsapp": "5511967221975"
   },
   "privacidade": {
-    "controlador": null,
-    "email": null
+    "controlador": "Wagner J Fernandes Jr.",
+    "politica": "src/legal/politica-privacidade.html"
   },
   "greenn": {
     "endpoint": "https://back.gdigital.com.br/form/register",
     "tenant_id": "313",
-    "form_id": "49",
-    "title": "MoreVibra"
+    "form_id": "49"
   },
   "medicao": {
     "gtm": "GTM-5ZBCMZTK",
-    "ga4": "G-ESX9CLGCTV"
+    "ga4": "G-ESX9CLGCTV",
+    "clarity": "zyp8p3nj51"
   },
   "habitacao": {
     "norma": "Decreto Municipal 64.895/2026",

@@ -12,11 +12,14 @@ Leitura do contêiner público GTM-MHBH3GP em 23/12/2026. Serve de referência d
 | Pinterest, Spotify, OpenAI | Mídia | Não adotar sem campanha |
 | Floodlight, Zapier e outros endpoints | Integrações dela | Não se aplica |
 
-## Eventos deste site (dataLayer)
-`mv_page_view`, `mv_intent`, `mv_catalog_filter`, `mv_catalog_search`, `mv_form_start`, `mv_form_submit_attempt`, `mv_lead_success`.
-Conversão principal: só `mv_lead_success`, emitido em `/obrigado/` depois do ACK da Greenn. No GTM: `mv_lead_success` → GA4 `generate_lead`.
+## Contêiner GTM-5ZBCMZTK no padrão dos sites (25/12/2026)
+Base: JDP V7 (base de importação definida em 12/12/2026), com os acréscimos das versões atuais: `user_data` em hash e `contact_channel` no `generate_lead`, `offer_name` na tentativa de envio e prioridade 100 na tag nativa.
 
-O GTM só é baixado após o aceite. `ad_user_data` fica negado: enviar e-mail ou telefone às plataformas exige aceite próprio, ainda não implementado.
+- GA4 G-ESX9CLGCTV · Clarity zyp8p3nj51 · 15 tags, 12 acionadores, 26 variáveis, 4 modelos de consentimento.
+- Eventos: `mv_page_view` (page_view), `mv_section_click`, `mv_catalog_filter`, `mv_catalog_search`, `mv_intent`, `mv_form_start`, `mv_form_submit_attempt`, `mv_lead_success` (generate_lead).
+- Só dispara em `www.morevibraresidencial.com.br` e depois do aceite. `generate_lead` só em `/obrigado/`, uma vez por cadastro confirmado.
+- Nenhum evento leva nome, texto digitado ou renda. E-mail e telefone só em hash, com a autorização específica do banner.
+- Não veio do MoreTegra: Pixel da Meta e servidor próprio (`t.moretegra.com.br`). Precisam de um pixel definido para este site.
 
-## Contêiner GTM-5ZBCMZTK (25/12/2026)
-GA4 G-ESX9CLGCTV. Uma tag do Google (dispara em `mv_page_view`, que gera o page_view) e seis eventos. Todas exigem `analytics_storage`. Nenhum evento leva nome, e-mail, telefone ou renda.
+## Origem do lead
+Sempre vão à Greenn: `project_name` (empreendimento ou página), `form_placement` (`form_49` ou `whatsapp_modal`) e `intent_type` (motivo ou botão clicado). UTMs, página de entrada, IDs do GA4 e cliques de anúncio só vão com o aceite correspondente.
