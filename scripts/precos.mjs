@@ -3,8 +3,8 @@
 import fs from "node:fs";
 const MAPA = "data/precos.json", BASE = "data/empreendimentos.json", DOC = "docs/PRECOS_A_CONFIRMAR.md", so = process.argv.includes("--check");
 const P = JSON.parse(fs.readFileSync(MAPA, "utf8")), bruto = fs.readFileSync(BASE, "utf8"), E = JSON.parse(bruto), err = [];
-const rs = n => "R$ " + n.toLocaleString("pt-BR"), br = d => d.split("-").reverse().join("/");
-const vale = p => p.confirmado?.preco ?? Math.max(p.vitrine, p.texto_legal);
+const rs = n => n == null ? "Sem divergência" : "R$ " + n.toLocaleString("pt-BR"), br = d => d.split("-").reverse().join("/");
+const vale = p => p.confirmado?.preco ?? Math.max(p.vitrine, p.texto_legal ?? 0);
 let novo = bruto, mudou = 0;
 for (const [slug, p] of Object.entries(P.itens)) {
   const e = E.find(e => e.slug === slug);
@@ -15,7 +15,7 @@ for (const [slug, p] of Object.entries(P.itens)) {
   const i = novo.indexOf(`"slug": "${slug}"`), j = novo.indexOf('"preco": ', i);
   novo = novo.slice(0, j) + novo.slice(j).replace(/"preco": [\d.]+/, `"preco": ${vale(p)}`); mudou++;
 }
-const L = Object.entries(P.itens).map(([slug, p]) => ({ p, nome: E.find(e => e.slug === slug)?.nome ?? slug })).sort((a, b) => Math.abs(b.p.vitrine - b.p.texto_legal) - Math.abs(a.p.vitrine - a.p.texto_legal));
+const L = Object.entries(P.itens).map(([slug, p]) => ({ p, nome: E.find(e => e.slug === slug)?.nome ?? slug })).sort((a, b) => Math.abs(vale(b.p) - b.p.vitrine) - Math.abs(vale(a.p) - a.p.vitrine));
 const pend = L.filter(l => !l.p.confirmado).length;
 const doc = `# Preços a confirmar com a Vibra
 
@@ -24,7 +24,7 @@ Gerado por \`scripts/precos.mjs\` a partir de \`data/precos.json\`. Não editar 
 Coleta: ${br(P.coletado)}. Pendentes: ${pend} de ${L.length}. Até a confirmação, o site publica o maior valor.
 O texto legal é o menor preço das unidades HIS, não do prédio todo.
 
-| Empreendimento | Vitrine | Texto legal | Publicado | Mudou? | Situação |
+| Empreendimento | Vitrine | Texto legal | Publicado | Mudou em relação à vitrine? | Situação |
 |---|---|---|---|---|---|
 ${L.map(({ p, nome }) => `| ${nome} | ${rs(p.vitrine)} | ${rs(p.texto_legal)} | **${rs(vale(p))}** | ${vale(p) === p.vitrine ? "Não" : `Sim, ${vale(p) > p.vitrine ? "+" : "−"}${rs(Math.abs(vale(p) - p.vitrine))}`} | ${p.confirmado ? `Confirmado em ${br(p.confirmado.data)}: ${p.confirmado.fonte}` : "A confirmar"} |`).join("\n")}
 

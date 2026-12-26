@@ -30,6 +30,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-26: 22 preços confirmados pela tabela da Vibra de dezembro/2026 (menor valor promocional "a partir de" de cada empreendimento); 19 mudaram no site.
 - 2026-12-26: 19 preços divergentes mapeados em `data/precos.json`; até a confirmação vale o maior (11 subiram). Tabela em `docs/PRECOS_A_CONFIRMAR.md`; `scripts/precos.mjs` aplica e a publicação confere.
 - 2026-12-26: `scripts/textos.mjs` gera `llms-full.txt`, `ai.txt` e `humans.txt` depois do build; `build.mjs` não mudou.
 - 2026-12-26: chave do IndexNow na raiz (`public/6434adb424144e3a979d9cbfa886909b.txt`, pública por definição do protocolo) para avisar o Bing das páginas.
