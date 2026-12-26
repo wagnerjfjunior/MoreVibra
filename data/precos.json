@@ -1,0 +1,204 @@
+{
+  "_leia": "Preços com vitrine, texto legal e valor confirmado. confirmado: null ou { preco, data, fonte }. Depois de editar, rodar node scripts/precos.mjs.",
+  "coletado": "2026-12-23",
+  "itens": {
+    "vibra-estacao-sao-mateus": {
+      "vitrine": 247900,
+      "texto_legal": 236000,
+      "confirmado": {
+        "preco": 246900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-conselheiro-carrao": {
+      "vitrine": 239900,
+      "texto_legal": 249700,
+      "confirmado": {
+        "preco": 234900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-estacao-campo-limpo": {
+      "vitrine": 249900,
+      "texto_legal": 265000,
+      "confirmado": {
+        "preco": 249900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-estacao-giovanni": {
+      "vitrine": 229900,
+      "texto_legal": 249900,
+      "confirmado": {
+        "preco": 229900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-estacao-vila-prudente": {
+      "vitrine": 249900,
+      "texto_legal": 259400,
+      "confirmado": {
+        "preco": 251400,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-estacao-vila-sonia": {
+      "vitrine": 292900,
+      "texto_legal": 274900,
+      "confirmado": {
+        "preco": 292900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-jardim-bonfiglioli": {
+      "vitrine": 239500,
+      "texto_legal": 237900,
+      "confirmado": {
+        "preco": 237500,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-marechal-tito": {
+      "vitrine": 249900,
+      "texto_legal": 264200,
+      "confirmado": {
+        "preco": 249900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-mooca": {
+      "vitrine": 269900,
+      "texto_legal": 308400,
+      "confirmado": {
+        "preco": 265600,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-nacoes-unidas": {
+      "vitrine": 336700,
+      "texto_legal": 274900,
+      "confirmado": {
+        "preco": 278700,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-origem-mooca": {
+      "vitrine": 229900,
+      "texto_legal": 239900,
+      "confirmado": {
+        "preco": 229900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-paes-de-barros": {
+      "vitrine": 309900,
+      "texto_legal": 239900,
+      "confirmado": {
+        "preco": 314600,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-parque-vila-prudente": {
+      "vitrine": 229900,
+      "texto_legal": 223700,
+      "confirmado": {
+        "preco": 227900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-parque-vila-sonia": {
+      "vitrine": 227900,
+      "texto_legal": 235000,
+      "confirmado": {
+        "preco": 227900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-rio-bonito": {
+      "vitrine": 284900,
+      "texto_legal": 239900,
+      "confirmado": {
+        "preco": 279000,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-sabara": {
+      "vitrine": 277900,
+      "texto_legal": 289900,
+      "confirmado": {
+        "preco": 277900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-veleiros": {
+      "vitrine": 284900,
+      "texto_legal": 274900,
+      "confirmado": {
+        "preco": 284900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-vila-romana": {
+      "vitrine": 233500,
+      "texto_legal": 249000,
+      "confirmado": {
+        "preco": 234300,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-vista-butanta": {
+      "vitrine": 229900,
+      "texto_legal": 236000,
+      "confirmado": {
+        "preco": 237900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-parque-cidade-universitaria": {
+      "vitrine": 279900,
+      "texto_legal": null,
+      "confirmado": {
+        "preco": 294589,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-belenzinho": {
+      "vitrine": 239900,
+      "texto_legal": null,
+      "confirmado": {
+        "preco": 239000,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    },
+    "vibra-reserva-marajoara": {
+      "vitrine": 229900,
+      "texto_legal": null,
+      "confirmado": {
+        "preco": 229900,
+        "data": "2026-12-04",
+        "fonte": "tabela da Vibra de dezembro/2026, preço promocional a partir de"
+      }
+    }
+  }
+}

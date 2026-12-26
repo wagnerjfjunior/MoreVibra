@@ -31,6 +31,10 @@ Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
 - 2026-12-25: Pixel da Meta e gateway próprio prontos e **desligados** (`medicao.gateway.ativo`). O mesmo interruptor troca aviso de cookies e política. Teste: `python3 tests/meta.py`.
+- 2026-12-26: 22 preços confirmados pela tabela da Vibra de dezembro/2026 (menor valor promocional "a partir de" de cada empreendimento); 19 mudaram no site.
+- 2026-12-26: 19 preços divergentes mapeados em `data/precos.json`; até a confirmação vale o maior (11 subiram). Tabela em `docs/PRECOS_A_CONFIRMAR.md`; `scripts/precos.mjs` aplica e a publicação confere.
+- 2026-12-26: `scripts/textos.mjs` gera `llms-full.txt`, `ai.txt` e `humans.txt` depois do build; `build.mjs` não mudou.
+- 2026-12-26: chave do IndexNow na raiz (`public/6434adb424144e3a979d9cbfa886909b.txt`, pública por definição do protocolo) para avisar o Bing das páginas.
 - 2026-12-25: padrão MoreTegra/JDP adotado: 8 eventos, 24 variáveis, Consent V3, Clarity `zyp8p3nj51`, origem do lead na Greenn e política em `/politicadeprivacidade/`.
 - 2026-12-25: badge do WhatsApp com cadastro obrigatório (formulário 49). A mensagem leva nome, motivo, página e endereço de origem.
 - 2026-12-25: corretor Wagner, CRECI-SP 297.586-F; `formulario_ativo` e `indexar` ligados.
