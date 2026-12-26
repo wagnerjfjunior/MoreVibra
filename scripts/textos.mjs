@@ -8,7 +8,8 @@ const coleta = E.map(e => e.coletado).sort().at(0), url = e => `${D}/empreendime
 const lugar = e => e.bairro ? `${e.bairro}, ${e.zona}` : `${e.zona} de São Paulo`;
 const varanda = { com: "com varanda", opcao: "com opção de varanda" }, vaga = { com: "com vaga", opcao: "com opção de vaga", sem: "sem vaga" };
 const estacao = e => e.estacao && `${e.estacao.min} min ${e.estacao.modo}: ${/^(Futura|Terminal)/.test(e.estacao.nome) ? "" : "estação "}${e.estacao.nome}`;
-const aviso = `Preço e renda são de referência, com dados coletados em ${br(coleta)}, e podem mudar sem aviso. Confirme valores e disponibilidade com o corretor.`;
+const precos = Object.values(J("data/precos.json").itens), dataPreco = precos.every(p => p.confirmado) ? precos.map(p => p.confirmado.data).sort().at(0) : coleta;
+const aviso = `Preço de referência de ${br(dataPreco)} e renda de referência de ${br(coleta)}. Podem mudar sem aviso: confirme valores e disponibilidade com o corretor.`;
 const ficha = e => [`### ${e.nome}`, ...[
   ["Página", url(e)], ["Situação", e.estagio], ["Local", lugar(e)], ["Endereço", e.rua && `${e.rua}, São Paulo, SP`],
   ["Plantas", [e.quartos.length && `${e.quartos.join(" e ")} ${e.quartos.length === 1 && e.quartos[0] === 1 ? "quarto" : "quartos"}`, e.areas.length && (e.areas.length === 1 ? `${e.areas[0]} m²` : `${e.areas[0]} a ${e.areas.at(-1)} m²`), varanda[e.varanda], vaga[e.vaga]].filter(Boolean).join("; ")],

@@ -525,7 +525,7 @@
    "min": 5,
    "modo": "a pé"
   },
-  "preco": 247900.0,
+  "preco": 246900,
   "renda": 3900.0,
   "areas": [
    32,
@@ -697,7 +697,7 @@
   "varanda": "com",
   "vaga": "sem",
   "estacao": null,
-  "preco": 279900.0,
+  "preco": 294589,
   "renda": null,
   "areas": [
    27,
@@ -1882,7 +1882,7 @@
    "min": 6,
    "modo": "a pé"
   },
-  "preco": 239900.0,
+  "preco": 239000,
   "renda": 3900.0,
   "areas": [
    27,
@@ -3165,7 +3165,7 @@
    "min": 15,
    "modo": "a pé"
   },
-  "preco": 249700,
+  "preco": 234900,
   "renda": 3900.0,
   "areas": [
    27,
@@ -4276,7 +4276,7 @@
    "min": 6,
    "modo": "a pé"
   },
-  "preco": 265000,
+  "preco": 249900,
   "renda": 4500.0,
   "areas": [
    27,
@@ -4788,7 +4788,7 @@
   "varanda": "opcao",
   "vaga": "sem",
   "estacao": null,
-  "preco": 249900,
+  "preco": 229900,
   "renda": 3800.0,
   "areas": [
    26,
@@ -5218,7 +5218,7 @@
    "min": 10,
    "modo": "de carro"
   },
-  "preco": 259400,
+  "preco": 251400,
   "renda": 3900.0,
   "areas": [
    34,
@@ -5962,7 +5962,7 @@
    "min": 10,
    "modo": "a pé"
   },
-  "preco": 239500.0,
+  "preco": 237500,
   "renda": 3800.0,
   "areas": [
    32,
@@ -7241,7 +7241,7 @@
    "min": 6,
    "modo": "de carro"
   },
-  "preco": 264200,
+  "preco": 249900,
   "renda": 3900.0,
   "areas": [
    32,
@@ -7450,7 +7450,7 @@
    "min": 9,
    "modo": "de carro"
   },
-  "preco": 308400,
+  "preco": 265600,
   "renda": 3900.0,
   "areas": [
    26,
@@ -7692,7 +7692,7 @@
    "min": 5,
    "modo": "de carro"
   },
-  "preco": 336700.0,
+  "preco": 278700,
   "renda": 5500.0,
   "areas": [
    27,
@@ -7923,7 +7923,7 @@
    "min": 9,
    "modo": "a pé"
   },
-  "preco": 239900,
+  "preco": 229900,
   "renda": 3900.0,
   "areas": [
    27,
@@ -8166,7 +8166,7 @@
   "varanda": "com",
   "vaga": "sem",
   "estacao": null,
-  "preco": 309900.0,
+  "preco": 314600,
   "renda": 6200.0,
   "areas": [
    26,
@@ -8732,7 +8732,7 @@
    "min": 5,
    "modo": "de carro"
   },
-  "preco": 229900.0,
+  "preco": 227900,
   "renda": 3900.0,
   "areas": [
    26,
@@ -8973,7 +8973,7 @@
    "min": 13,
    "modo": "de carro"
   },
-  "preco": 235000,
+  "preco": 227900,
   "renda": 3800.0,
   "areas": [
    27,
@@ -9738,7 +9738,7 @@
    "min": 6,
    "modo": "de carro"
   },
-  "preco": 284900.0,
+  "preco": 279000,
   "renda": 4900.0,
   "areas": [
    34,
@@ -9970,7 +9970,7 @@
    "min": 10,
    "modo": "de carro"
   },
-  "preco": 289900,
+  "preco": 277900,
   "renda": 4900.0,
   "areas": [
    37,
@@ -11847,7 +11847,7 @@
    "min": 10,
    "modo": "a pé"
   },
-  "preco": 249000,
+  "preco": 234300,
   "renda": null,
   "areas": [
    24,
@@ -12089,7 +12089,7 @@
    "min": 7,
    "modo": "de carro"
   },
-  "preco": 236000,
+  "preco": 237900,
   "renda": 4400.0,
   "areas": [
    27,
