@@ -1,0 +1,101 @@
+{
+  "_leia": "Preços divergentes na origem. confirmado: null ou { preco, data, fonte }. Depois de editar, rodar node scripts/precos.mjs.",
+  "coletado": "2026-12-23",
+  "itens": {
+    "vibra-estacao-sao-mateus": {
+      "vitrine": 247900,
+      "texto_legal": 236000,
+      "confirmado": null
+    },
+    "vibra-conselheiro-carrao": {
+      "vitrine": 239900,
+      "texto_legal": 249700,
+      "confirmado": null
+    },
+    "vibra-estacao-campo-limpo": {
+      "vitrine": 249900,
+      "texto_legal": 265000,
+      "confirmado": null
+    },
+    "vibra-estacao-giovanni": {
+      "vitrine": 229900,
+      "texto_legal": 249900,
+      "confirmado": null
+    },
+    "vibra-estacao-vila-prudente": {
+      "vitrine": 249900,
+      "texto_legal": 259400,
+      "confirmado": null
+    },
+    "vibra-estacao-vila-sonia": {
+      "vitrine": 292900,
+      "texto_legal": 274900,
+      "confirmado": null
+    },
+    "vibra-jardim-bonfiglioli": {
+      "vitrine": 239500,
+      "texto_legal": 237900,
+      "confirmado": null
+    },
+    "vibra-marechal-tito": {
+      "vitrine": 249900,
+      "texto_legal": 264200,
+      "confirmado": null
+    },
+    "vibra-mooca": {
+      "vitrine": 269900,
+      "texto_legal": 308400,
+      "confirmado": null
+    },
+    "vibra-nacoes-unidas": {
+      "vitrine": 336700,
+      "texto_legal": 274900,
+      "confirmado": null
+    },
+    "vibra-origem-mooca": {
+      "vitrine": 229900,
+      "texto_legal": 239900,
+      "confirmado": null
+    },
+    "vibra-paes-de-barros": {
+      "vitrine": 309900,
+      "texto_legal": 239900,
+      "confirmado": null
+    },
+    "vibra-parque-vila-prudente": {
+      "vitrine": 229900,
+      "texto_legal": 223700,
+      "confirmado": null
+    },
+    "vibra-parque-vila-sonia": {
+      "vitrine": 227900,
+      "texto_legal": 235000,
+      "confirmado": null
+    },
+    "vibra-rio-bonito": {
+      "vitrine": 284900,
+      "texto_legal": 239900,
+      "confirmado": null
+    },
+    "vibra-sabara": {
+      "vitrine": 277900,
+      "texto_legal": 289900,
+      "confirmado": null
+    },
+    "vibra-veleiros": {
+      "vitrine": 284900,
+      "texto_legal": 274900,
+      "confirmado": null
+    },
+    "vibra-vila-romana": {
+      "vitrine": 233500,
+      "texto_legal": 249000,
+      "confirmado": null
+    },
+    "vibra-vista-butanta": {
+      "vitrine": 229900,
+      "texto_legal": 236000,
+      "confirmado": null
+    }
+  }
+}

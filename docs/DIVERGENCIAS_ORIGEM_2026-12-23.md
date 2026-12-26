@@ -36,5 +36,5 @@ Coletado das páginas públicas da Vibra. Onde a origem se contradiz, o site omi
 | Vibra Vila Romana | preço da vitrine R$ 233500 difere do texto legal R$ 249000 |
 | Vibra Vista Butantã | preço da vitrine R$ 229900 difere do texto legal R$ 236000 |
 
-Preço exibido = "a partir de" da vitrine oficial em 23/12/2026. Confirmar com a tabela vigente antes de publicar.
+Preços divergentes: vale o maior valor até a confirmação. Ver `PRECOS_A_CONFIRMAR.md`.
 Os 36 esgotados não exibem preço: a origem traz valores de preenchimento, como "R$ 333 mil", em vários deles.

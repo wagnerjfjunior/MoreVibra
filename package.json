@@ -1,1 +1,1 @@
-{ "name": "morevibra", "private": true, "type": "module", "scripts": { "build": "node scripts/build.mjs && node scripts/textos.mjs", "validate": "node scripts/validate.mjs", "serve": "python3 -m http.server 8090 -d dist" } }
+{ "name": "morevibra", "private": true, "type": "module", "scripts": { "build": "node scripts/precos.mjs --check && node scripts/build.mjs && node scripts/textos.mjs", "validate": "node scripts/validate.mjs", "serve": "python3 -m http.server 8090 -d dist" } }

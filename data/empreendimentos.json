@@ -3165,7 +3165,7 @@
    "min": 15,
    "modo": "a pé"
   },
-  "preco": 239900.0,
+  "preco": 249700,
   "renda": 3900.0,
   "areas": [
    27,
@@ -4276,7 +4276,7 @@
    "min": 6,
    "modo": "a pé"
   },
-  "preco": 249900.0,
+  "preco": 265000,
   "renda": 4500.0,
   "areas": [
    27,
@@ -4788,7 +4788,7 @@
   "varanda": "opcao",
   "vaga": "sem",
   "estacao": null,
-  "preco": 229900.0,
+  "preco": 249900,
   "renda": 3800.0,
   "areas": [
    26,
@@ -5218,7 +5218,7 @@
    "min": 10,
    "modo": "de carro"
   },
-  "preco": 249900.0,
+  "preco": 259400,
   "renda": 3900.0,
   "areas": [
    34,
@@ -7241,7 +7241,7 @@
    "min": 6,
    "modo": "de carro"
   },
-  "preco": 249900.0,
+  "preco": 264200,
   "renda": 3900.0,
   "areas": [
    32,
@@ -7450,7 +7450,7 @@
    "min": 9,
    "modo": "de carro"
   },
-  "preco": 269900.0,
+  "preco": 308400,
   "renda": 3900.0,
   "areas": [
    26,
@@ -7923,7 +7923,7 @@
    "min": 9,
    "modo": "a pé"
   },
-  "preco": 229900.0,
+  "preco": 239900,
   "renda": 3900.0,
   "areas": [
    27,
@@ -8973,7 +8973,7 @@
    "min": 13,
    "modo": "de carro"
   },
-  "preco": 227900.0,
+  "preco": 235000,
   "renda": 3800.0,
   "areas": [
    27,
@@ -9970,7 +9970,7 @@
    "min": 10,
    "modo": "de carro"
   },
-  "preco": 277900.0,
+  "preco": 289900,
   "renda": 4900.0,
   "areas": [
    37,
@@ -11847,7 +11847,7 @@
    "min": 10,
    "modo": "a pé"
   },
-  "preco": 233500.0,
+  "preco": 249000,
   "renda": null,
   "areas": [
    24,
@@ -12089,7 +12089,7 @@
    "min": 7,
    "modo": "de carro"
   },
-  "preco": 229900.0,
+  "preco": 236000,
   "renda": 4400.0,
   "areas": [
    27,
