@@ -8,6 +8,8 @@ Portal independente de corretagem com os empreendimentos Vibra em São Paulo, no
 |---|---|
 | `site.config.json` | Domínio, corretor, CRECI, WhatsApp, Greenn, GTM e limites HIS/HMP. `null` = recurso desligado |
 | `data/empreendimentos.json` | Fatos por empreendimento, com fonte, data e alertas |
+| `data/palavras-chave.json` | Mapa RESF: a busca principal de cada página, com volume. Uma busca, uma página dona |
+| `data/regioes.json` | Texto próprio de cada zona. Dados entram por `{slug.campo}`; número digitado à mão é recusado |
 | `src/runtime/` | Módulos portados do JDP (`fbedc96`): consentimento V3, medição, origem do lead, formulário 49, gate do WhatsApp |
 | `tests/fluxo.py` | Fluxo no navegador com a Greenn simulada (nenhum lead real) |
 | `scripts/build.mjs` | Molde único de todas as páginas |
@@ -30,6 +32,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-27: mapa de palavras-chave por página e trava no `validate`: busca sem dona ou com duas donas, título ou H1 sem a busca principal. Zonas Leste, Oeste e Sul ganham guia próprio e tabela de preços. URLs, títulos, descrições e H1 não mudaram. Vendeu ou lançou um empreendimento? Atualize o texto da zona em `data/regioes.json`.
 - 2026-12-26: testes sem nenhuma rede (proxy inválido). Antes, o envio com `keepalive` do `fluxo.py` escapava do bloqueio e 9 eventos de teste (PageView e ViewContent, sem lead nem dado pessoal) chegaram à Meta.
 - 2026-12-27: sitemap com `<lastmod>` real por página. `scripts/lastmod.mjs` compara o conteúdo com `data/lastmod.json`; `npm run build` atualiza o mapa, que precisa ir junto no commit, e a publicação confere.
 - 2026-12-26: `consent.js`: ao voltar pelo navegador depois de recusar em outra página, a página recarrega sem as tags antes de o Pixel contar. Política explica a associação com a conta Google (Google Signals).

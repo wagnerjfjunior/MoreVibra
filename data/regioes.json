@@ -1,0 +1,46 @@
+{
+  "Zona Leste": {
+    "titulo": "Como escolher um apartamento na Zona Leste?",
+    "abre": "A Zona Leste é grande, e o bairro muda o trajeto, a planta e o preço. Separamos os projetos em três grupos para você comparar só o que faz sentido para a sua rotina.",
+    "blocos": [
+      { "h": "Mooca e Belenzinho: metrô e comércio por perto", "p": [
+        "Para quem quer ir de metrô, comece por dois. O {vibra-origem-mooca} fica a {vibra-origem-mooca.estacao}, e o {vibra-belenzinho}, a {vibra-belenzinho.estacao}. No Belenzinho, o Parque Belém também entra na conta: são {vibra-belenzinho.ponto:Parque Belém}.",
+        "O {vibra-mooca} é o caminho para quem precisa de garagem, porque tem opção de vaga, e há um supermercado Hirota a {vibra-mooca.ponto:Hirota Supermercados}. Já o {vibra-paes-de-barros} fica na avenida de mesmo nome, a {vibra-paes-de-barros.ponto:Clube Atlético Juventus - Sede Social} da sede social do Juventus." ] },
+      { "h": "Vila Prudente e Vila Ema: compare o caminho até a estação", "p": [
+        "O {vibra-parque-vila-prudente} tem plantas de {vibra-parque-vila-prudente.area} e fica a {vibra-parque-vila-prudente.estacao}, na Linha Prata. O {vibra-estacao-vila-prudente} só tem apartamentos de 2 quartos e oferece opção de vaga. Apesar do nome, o tempo informado até a estação Vila Prudente é de {vibra-estacao-vila-prudente.ponto:Vila Prudente}: confira esse trajeto na visita.",
+        "Na Vila Ema, o {vibra-vila-ema} está em breve lançamento. A Avenida Vila Ema fica a {vibra-vila-ema.ponto:Av Vila Ema}. Quem se cadastra recebe a tabela quando ela for liberada." ] },
+      { "h": "Carrão, São Mateus e São Miguel Paulista: três rotinas diferentes", "p": [
+        "O {vibra-estacao-sao-mateus} é o que fica mais fácil para quem depende da Linha Prata: {vibra-estacao-sao-mateus.estacao}. O {vibra-conselheiro-carrao} fica perto do comércio da Avenida Conselheiro Carrão e a {vibra-conselheiro-carrao.ponto:Shopping Metro Boulevard Tatuape} do Shopping Metrô Boulevard Tatuapé.",
+        "Em São Miguel Paulista, o {vibra-marechal-tito} tem plantas de 2 quartos, de {vibra-marechal-tito.area}, e um supermercado D'avó a {vibra-marechal-tito.ponto:D'avó Supermercados}. Até a estação Jardim Helena-Vila Mara, o tempo informado é de {vibra-marechal-tito.ponto:Jardim Helena Vila Mara}." ] }
+    ]
+  },
+  "Zona Oeste": {
+    "titulo": "Como escolher um apartamento na Zona Oeste?",
+    "abre": "Na Zona Oeste, a pergunta que mais ajuda é: para onde você vai todos os dias? Lapa, USP e o eixo da Raposo Tavares pedem endereços bem diferentes.",
+    "blocos": [
+      { "h": "Lapa e Água Branca: resolver a semana a pé", "p": [
+        "O {vibra-vila-romana} fica na Rua Clélia, a {vibra-vila-romana.estacao}. O Poupatempo Lapa está a {vibra-vila-romana.ponto:Poupatempo Lapa} e o Shopping Center Lapa, a {vibra-vila-romana.ponto:Shopping Center Lapa}. São plantas de {vibra-vila-romana.area}, com opção de varanda, mas sem vaga de garagem." ] },
+      { "h": "Butantã e Cidade Universitária: para quem estuda ou trabalha na USP", "p": [
+        "O {vibra-vista-butanta} fica a {vibra-vista-butanta.ponto:Cidade Universitária (portão 3)} do portão 3 da Cidade Universitária. Também tem opção de vaga, o que pesa para quem não abre mão do carro.",
+        "O {vibra-parque-cidade-universitaria}, na Avenida Corifeu de Azevedo Marques, está a {vibra-parque-cidade-universitaria.ponto:Cidade Universitária (portão 3)} do mesmo portão e a {vibra-parque-cidade-universitaria.ponto:Hospital Universitário da Usp} do Hospital Universitário. As plantas vão de {vibra-parque-cidade-universitaria.area}, com varanda." ] },
+      { "h": "Vila Sônia, Bonfiglioli e Raposo Tavares: metrô ou parque?", "p": [
+        "Se a prioridade é a Linha Amarela, veja o {vibra-estacao-vila-sonia}, a {vibra-estacao-vila-sonia.estacao}, com apartamentos de 2 quartos. O {vibra-jardim-bonfiglioli} fica no bairro de mesmo nome e tem plantas de {vibra-jardim-bonfiglioli.area}: faça o caminho até a estação antes de decidir.",
+        "Se a prioridade é área verde, o {vibra-parque-vila-sonia} fica a {vibra-parque-vila-sonia.ponto:Parque Chácara do Jockey} do Parque Chácara do Jockey. A estação mais próxima na ficha ainda é futura, então planeje o trajeto com o transporte que existe hoje. O {vibra-eiras-garcia}, em breve lançamento, tem o CEU Butantã a {vibra-eiras-garcia.ponto:Ceu Butantã}." ] }
+    ]
+  },
+  "Zona Sul": {
+    "titulo": "Como escolher um apartamento na Zona Sul?",
+    "abre": "A Zona Sul vai do entorno de Congonhas até a represa Guarapiranga. Antes da planta, decida se você precisa de metrô, de garagem ou de ficar perto da Marginal.",
+    "blocos": [
+      { "h": "Campo Limpo e Vila das Belezas: Linha Lilás e serviços", "p": [
+        "O {vibra-estacao-campo-limpo} é a escolha de quem vai de metrô: fica a {vibra-estacao-campo-limpo.estacao}. O Shopping Campo Limpo está a {vibra-estacao-campo-limpo.ponto:Shopping Campo Limpo} e o Sesc, a {vibra-estacao-campo-limpo.ponto:Sesc Campo Limpo}.",
+        "O {vibra-estacao-giovanni}, na Vila Nova das Belezas, tem plantas de {vibra-estacao-giovanni.area} com opção de varanda. O Hospital Municipal de Campo Limpo fica a {vibra-estacao-giovanni.ponto:Hospital Municipal de Campo Limpo}." ] },
+      { "h": "Marginal, Marajoara e Congonhas: para quem circula de carro", "p": [
+        "O {vibra-nacoes-unidas} fica na própria Avenida das Nações Unidas, a {vibra-nacoes-unidas.ponto:Mais Shopping} do Mais Shopping. O {vibra-reserva-marajoara} tem opção de vaga e está a {vibra-reserva-marajoara.ponto:Avenida Interlagos} da Avenida Interlagos. O {vibra-sabara} só tem plantas de 2 quartos, com varanda, a {vibra-sabara.ponto:Shopping Sp Market} do Shopping SP Market.",
+        "Perto de Congonhas, o {vibra-jardim-prudencia} está em breve lançamento: são {vibra-jardim-prudencia.ponto:Aeroporto Congonhas} até o aeroporto e {vibra-jardim-prudencia.ponto:Avenida Washington Luís} até a Avenida Washington Luís." ] },
+      { "h": "Socorro e Veleiros: dois quartos perto da Guarapiranga", "p": [
+        "O {vibra-veleiros} e o {vibra-rio-bonito} ficam na mesma rua, a Olívia Guedes Penteado. Os dois têm apartamentos de 2 quartos e opção de vaga. A diferença está na planta: {vibra-veleiros.area} no primeiro e {vibra-rio-bonito.area} no segundo.",
+        "Vale visitar os dois no mesmo dia e conhecer o entorno da represa. Para o trem, eles dependem de carro até a estação Socorro, da Linha Esmeralda." ] }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_regra": "Cada página indexada é dona de UMA busca principal. Nenhuma busca (principal ou secundária) pode ter duas donas. Páginas de empreendimento têm como principal o próprio nome e não entram aqui. O validate confere.",
+  "_fonte": "Volume mensal estimado no Brasil, OpenSEO, 27/12/2026. null = sem volume medido.",
+  "paginas": {
+    "/": { "principal": "vibra residencial", "volume": 5400, "secundarias": ["apartamentos vibra", "apartamentos vibra residencial"], "h1_livre": "H1 é a pergunta da busca por renda; a marca está no título e na abertura" },
+    "/empreendimentos/": { "principal": "empreendimentos vibra", "volume": 50, "secundarias": ["vibra empreendimentos são paulo", "todos os empreendimentos vibra"] },
+    "/apartamento-na-planta/": { "principal": "apartamento na planta em são paulo", "volume": 590, "secundarias": ["apartamento na planta"] },
+    "/minha-casa-minha-vida/": { "principal": "minha casa minha vida são paulo", "volume": 3600, "secundarias": ["minha casa minha vida 2026"] },
+    "/regioes/zona-leste/": { "principal": "apartamento na planta zona leste", "volume": 480, "secundarias": ["apartamento zona leste", "apartamento à venda zona leste", "minha casa minha vida zona leste", "apartamento na planta mooca", "apartamento na planta vila prudente"] },
+    "/regioes/zona-oeste/": { "principal": "apartamento na planta zona oeste", "volume": 40, "secundarias": ["apartamento zona oeste", "minha casa minha vida zona oeste", "apartamento na planta butantã", "apartamento na planta lapa"] },
+    "/regioes/zona-sul/": { "principal": "apartamento na planta zona sul", "volume": 390, "secundarias": ["apartamento zona sul", "minha casa minha vida zona sul", "apartamento na planta campo limpo"] },
+    "/regioes/zona-norte/": { "principal": "apartamento zona norte", "volume": 720, "secundarias": ["apartamento na planta zona norte", "minha casa minha vida zona norte"] },
+    "/politicadeprivacidade/": { "principal": null, "motivo": "página legal, não disputa busca" }
+  }
+}
