@@ -30,6 +30,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-27: origem do lead ao usar o botão Voltar: `src/runtime/attribution.js` relê a escolha antes do `consent.js`, igual ao JDP. Novo teste `node tests/attribution.mjs --mutations` (44 casos, 28 mutações); sem a correção, 3 casos falham. Consentimento e envio não mudaram.
 - 2026-12-26: testes sem nenhuma rede (proxy inválido). Antes, o envio com `keepalive` do `fluxo.py` escapava do bloqueio e 9 eventos de teste (PageView e ViewContent, sem lead nem dado pessoal) chegaram à Meta.
 - 2026-12-27: sitemap com `<lastmod>` real por página. `scripts/lastmod.mjs` compara o conteúdo com `data/lastmod.json`; `npm run build` atualiza o mapa, que precisa ir junto no commit, e a publicação confere.
 - 2026-12-26: `consent.js`: ao voltar pelo navegador depois de recusar em outra página, a página recarrega sem as tags antes de o Pixel contar. Política explica a associação com a conta Google (Google Signals).
