@@ -30,6 +30,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-26: Meta **ligada** (`medicao.gateway.ativo: true`): Pixel pelo GTM (versão 4) e gateway, com aviso de cookies e política novos. Reverter: `false` e publicar.
 - 2026-12-25: Pixel da Meta e gateway próprio prontos e **desligados** (`medicao.gateway.ativo`). O mesmo interruptor troca aviso de cookies e política. Teste: `python3 tests/meta.py`.
 - 2026-12-26: 22 preços confirmados pela tabela da Vibra de dezembro/2026 (menor valor promocional "a partir de" de cada empreendimento); 19 mudaram no site.
 - 2026-12-26: 19 preços divergentes mapeados em `data/precos.json`; até a confirmação vale o maior (11 subiram). Tabela em `docs/PRECOS_A_CONFIRMAR.md`; `scripts/precos.mjs` aplica e a publicação confere.

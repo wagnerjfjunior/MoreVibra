@@ -23,7 +23,7 @@
     "ga4": "G-ESX9CLGCTV",
     "clarity": "zyp8p3nj51",
     "gateway": {
-      "ativo": false,
+      "ativo": true,
       "endpoint": "https://t.morevibraresidencial.com.br/v1/browser-events",
       "project": "mv",
       "key": "pk_mv_FM3j6OZArcPIS87Vno9ND4XW"
