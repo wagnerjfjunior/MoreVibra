@@ -35,6 +35,10 @@ Coletado das páginas públicas da Vibra. Onde a origem se contradiz, o site omi
 | Vibra Vila Romana | 10 min a pé para ~1 km em linha reta: conferir |
 | Vibra Vila Romana | preço da vitrine R$ 233500 difere do texto legal R$ 249000 |
 | Vibra Vista Butantã | preço da vitrine R$ 229900 difere do texto legal R$ 236000 |
+| Vibra Jardim Bonfiglioli | estação omitida: diz 10 min a pé da Vila Sônia; coordenada fica a ~2,3 km em linha reta |
+| Vibra Rio Bonito | ponto omitido: Represa Guarapiranga: diz 6 min de carro; o Veleiros, na mesma rua, diz 5 min a pé |
+| Vibra Veleiros | ponto omitido: Represa Guarapiranga: diz 5 min a pé; o Rio Bonito, na mesma rua, diz 6 min de carro |
+| Vibra Vista Butantã | ponto omitido: Parque Villa Lobos: diz 14 min a pé; coordenada fica a ~3 km em linha reta |
 
 Preços divergentes: vale o maior valor até a confirmação. Ver `PRECOS_A_CONFIRMAR.md`.
 Os 36 esgotados não exibem preço: a origem traz valores de preenchimento, como "R$ 333 mil", em vários deles.

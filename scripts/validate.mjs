@@ -27,6 +27,26 @@ for (const x of E) {
   if (x.vendido && /id="valores"/.test(h)) e("bloco de valores em esgotado");
   if (!/<picture>/.test(h)) e("sem capa");
 }
+/* RESF: cada página indexada é dona de uma busca principal (data/palavras-chave.json); a do empreendimento é o próprio nome. */
+{ const K = JSON.parse(fs.readFileSync("data/palavras-chave.json")).paginas, dona = new Map(), VAZIAS = new Set("a o as os e em na no nas nos de da do das dos para com todos".split(" "));
+  const termos = s => des(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/<[^>]+>/g, " ").replace(/\bsp\b/g, "sao paulo").split(/[^a-z0-9]+/).filter(w => w && !VAZIAS.has(w)).map(w => w.length > 3 ? w.replace(/s$/, "") : w);
+  const mapa = new Map(Object.entries(K)); for (const x of E) mapa.set(`/empreendimentos/${x.slug}/`, { principal: x.nome });
+  const idx = P.filter(f => /name="robots" content="index,/.test(fs.readFileSync(f, "utf8"))).map(f => "/" + path.relative("dist", f).split(path.sep).join("/").replace(/index\.html$/, ""));
+  if (C.indexar) { for (const r of idx) if (!mapa.has(r)) err.push(`${r}: sem busca principal em data/palavras-chave.json`); for (const r of Object.keys(K)) if (!idx.includes(r)) err.push(`palavras-chave.json: ${r} não é página indexada`); }
+  for (const [r, k] of mapa) {
+    if (!k.principal) { if (!k.motivo) err.push(`${r}: sem busca principal e sem motivo`); continue; }
+    for (const b of [k.principal, ...(k.secundarias || [])]) { const c = [...new Set(termos(b))].sort().join(" "), d = dona.get(c); if (d && d !== r) err.push(`busca "${b}" disputada por ${d} e ${r}`); dona.set(c, r); }
+    const arq = `dist${r}index.html`; if (!fs.existsSync(arq)) continue;
+    const h = fs.readFileSync(arq, "utf8"), t = termos(h.match(/<title>(.*?)<\/title>/)[1]), h1 = termos(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1]), q = termos(k.principal);
+    const ft = q.filter(w => !t.includes(w)), fh = q.filter(w => !["sao", "paulo"].includes(w) && !h1.includes(w));
+    if (ft.length) err.push(`${r}: título sem "${ft.join(" ")}" da busca principal`); if (fh.length && !k.h1_livre) err.push(`${r}: H1 sem "${fh.join(" ")}" da busca principal`);
+  } }
+/* Texto das zonas: cita todos os empreendimentos à venda da zona, só eles, e nenhum número digitado à mão. */
+{ const R = JSON.parse(fs.readFileSync("data/regioes.json"));
+  for (const [z, g] of Object.entries(R)) { const t = [g.titulo, g.abre, ...g.blocos.flatMap(b => [b.h, ...b.p])].join("\n"), cit = new Set([...t.matchAll(/\{([a-z0-9-]+)[.}]/g)].map(m => m[1])), da = E.filter(x => x.zona === z && !x.vendido).map(x => x.slug);
+    for (const s of da) if (!cit.has(s)) err.push(`regioes.json: ${z} não cita ${s}`); for (const s of cit) if (!da.includes(s)) err.push(`regioes.json: ${z} cita ${s}, que não está à venda na zona`);
+    const m = t.replace(/\{[^}]*\}/g, "").replace(/\b2 quartos\b|portão 3/g, "").match(/\d+/); if (m) err.push(`regioes.json: ${z} tem número digitado à mão (${m[0]}); use {slug.campo}`);
+    for (const s of new Set([...t.matchAll(/\{([a-z0-9-]+)\}[^{}.]*(?:só tem (?:apartamentos|plantas) de 2 quartos)/g)].map(m => m[1]))) if (E.find(x => x.slug === s)?.quartos.join() !== "2") err.push(`regioes.json: ${s} não tem só 2 quartos`); } }
 if (C.formulario_ativo) for (const [k, v] of Object.entries({ "greenn.form_id": C.greenn.form_id, "privacidade.controlador": C.privacidade.controlador, "corretor.whatsapp": C.corretor.whatsapp })) if (!v) err.push(`formulario_ativo=true exige ${k}`);
 if (C.indexar) for (const [k, v] of Object.entries({ formulario_ativo: C.formulario_ativo, "corretor.nome": C.corretor.nome, "corretor.creci": C.corretor.creci })) if (!v) err.push(`indexar=true exige ${k}`);
 for (const f of P) { const h = fs.readFileSync(f, "utf8"); if (h.includes('id="mv-lead-form"')) for (const o of C.rendas) if (!h.includes(`<option>${o}</option>`)) err.push(`${f}: falta a faixa ${o}`); }
