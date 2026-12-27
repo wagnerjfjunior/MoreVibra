@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "true",
-  "buildCommand": "node scripts/precos.mjs --check && node scripts/build.mjs && node scripts/textos.mjs && node scripts/validate.mjs",
+  "buildCommand": "node scripts/precos.mjs --check && node scripts/build.mjs && node scripts/textos.mjs && node scripts/lastmod.mjs --check && node scripts/validate.mjs",
   "outputDirectory": "dist",
   "trailingSlash": true,
   "git": {
