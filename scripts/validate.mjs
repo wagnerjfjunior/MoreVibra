@@ -32,6 +32,12 @@ if (C.indexar) for (const [k, v] of Object.entries({ formulario_ativo: C.formula
 for (const f of P) { const h = fs.readFileSync(f, "utf8"); if (h.includes('id="mv-lead-form"')) for (const o of C.rendas) if (!h.includes(`<option>${o}</option>`)) err.push(`${f}: falta a faixa ${o}`); }
 /* Padrão dos sites: badge do WhatsApp com origem, modal, consentimento e identidade em toda página; política com controlador. */
 for (const f of P) { const h = fs.readFileSync(f, "utf8"), ob = f.includes("obrigado"); for (const t of ['id="mv-wag-tpl"', "data-mv-consent", "data-mv-manage", "data-mv-page-identity=", ...(ob ? ["data-mv-thanks"] : [`https://wa.me/${C.corretor.whatsapp}?text=`, "data-page="])]) if (!h.includes(t)) err.push(`${f}: falta ${t}`); if (h.includes("%%JS%%")) err.push(`${f}: script não resolvido`); }
+/* Meta: textos e configuração andam juntos. Desligada, nada carrega e o site diz que não usa. O ID do Pixel nunca entra no Git: fica no GTM e no segredo do gateway. */
+{ const g = C.medicao.gateway, on = g.ativo === true, pol = fs.readFileSync("dist/politicadeprivacidade/index.html", "utf8"), hm = fs.readFileSync("dist/index.html", "utf8");
+  if (on && !/^pk_mv_[A-Za-z0-9]{16,}$/.test(g.key)) err.push("gateway.key inválida");
+  if (Object.values({ ...C.medicao, ...g }).some(v => /^\d{14,20}$/.test(String(v)))) err.push("ID de Pixel no config: ele fica só no GTM e no wrangler");
+  if (/<!--/.test(pol)) err.push("marcador condicional sobrou na política");
+  if (on === pol.includes("não usa o Pixel da Meta") || on !== hm.includes("Google e a Meta")) err.push("texto de privacidade não corresponde ao uso da Meta"); }
 if (!fs.readFileSync("dist/politicadeprivacidade/index.html", "utf8").includes(C.privacidade.controlador)) err.push("política sem o controlador do config");
 for (const r of PROIBIDOS.slice(0, 5)) { const m = fs.readFileSync("dist/site.js", "utf8").match(r); if (m) err.push("site.js: conteúdo proibido " + m[0]); }
 if (C.habitacao.vigencia !== String(new Date().getFullYear())) console.warn(`AVISO: limites HIS/HMP são de ${C.habitacao.vigencia}; revisar o decreto do ano.`);

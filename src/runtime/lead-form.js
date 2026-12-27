@@ -154,6 +154,7 @@
             try {
               var binding = w.MVLeadMarker.takeWrittenBinding(snap);
               if (binding && w.MVUPD && updAccepted) await w.MVUPD.stage({ack:true,binding:binding,email:v.data.email,phone:v.data.telefone,consentAtSubmit:true});
+              if (w.MVGW && updAccepted) await w.MVGW.stage({ack:true,email:v.data.email,phone:v.data.telefone,consentAtSubmit:true});
             } catch (_) {}
             w.location.assign(THANKS);
           } else if (w.MVUPD) w.MVUPD.clear();
