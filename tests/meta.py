@@ -29,7 +29,7 @@ dl = lambda g: g.evaluate("dataLayer.filter(x=>x.event).map(x=>x)")
 def form(g):
     g.fill('#l-nome', 'Ana Teste'); g.fill('#l-tel', '11912345678'); g.fill('#l-mail', ' Ana@Exemplo.com '.strip()); g.select_option('#l-renda', index=3); g.click('#mv-lead-form button[type=submit]'); g.wait_for_url('**/obrigado/'); g.wait_for_timeout(1200)
 with P() as p:
-    b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox'])
+    b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox', '--proxy-server=http://127.0.0.1:9', '--proxy-bypass-list=<-loopback>'])
     c, g, gw = ctx(b); g.goto(H + '/empreendimentos/vibra-belenzinho/?utm_source=x&fbclid=AbC123'); g.wait_for_timeout(1800); ok('nada antes do aceite', not gw)
     g.click('[data-mv-accept]'); g.wait_for_timeout(2200); n = [x[1]['event_name'] for x in gw]; ok('PageView e ViewContent, uma vez cada', sorted(n) == ['PageView', 'ViewContent'], n)
     e = {x['event']: x for x in dl(g)}; s = {x[1]['event_name']: x[1] for x in gw}
