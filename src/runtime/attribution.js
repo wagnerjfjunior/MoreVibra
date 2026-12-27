@@ -256,6 +256,6 @@
   document.addEventListener("mv:consent-changed", () => { try { syncAttribution(); } catch (_) {} });
   // Captura: precisa rodar antes do ouvinte de storage do Consent V3, que relê a escolha e avisa a página.
   window.addEventListener?.("storage", event => { if (event.key === null || event.key === "mv.consent.v3") consentForeign = true; }, true);
-  window.addEventListener?.("pageshow", event => { try { if (event.persisted) { restoredAt = Date.now(); syncAttribution(); } } catch (_) {} });
+  window.addEventListener?.("pageshow", event => { try { if (event.persisted) { restoredAt = Date.now(); syncAttribution(); } } catch (_) {} }, true); // captura: roda antes do consent.js, que pode interromper o aviso
   window.MVAttribution = Object.freeze({ fields });
 })(window, document);
