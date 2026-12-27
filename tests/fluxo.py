@@ -24,7 +24,7 @@ def nomes(g): return [x['event'] for x in evs(g)]
 def modal(g):
     g.click('.wa-float'); g.fill('#mv-wag-nome', 'Ana Teste'); g.fill('#mv-wag-email', 'ana@exemplo.com'); g.fill('#mv-wag-tel', '11912345678'); g.select_option('#mv-wag-renda', index=3); g.select_option('#mv-wag-motivo', 'visita'); g.click('#mv-wag-form button[type=submit]')
 with P() as p:
-    b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox'])
+    b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), args=['--no-sandbox', '--proxy-server=http://127.0.0.1:9', '--proxy-bypass-list=<-loopback>'])
     c, g, e = ctx(b); g.goto(H + '/empreendimentos/vibra-lapa/?utm_source=google&utm_medium=cpc&gclid=abc123'); g.wait_for_timeout(500)
     ok('nada externo antes do aceite', not e['ext'], e['ext']); ok('sem link direto ao WhatsApp', g.eval_on_selector_all('a[href*="wa.me"]', 'a=>a.length') == 0)
     g.click('[data-mv-accept]'); g.wait_for_timeout(300); ok('GTM após aceite', any('gtm.js?id=GTM-5ZBCMZTK' in x for x in e['ext']), e['ext']); ok('aceite e page_view', {'mv_consent_accept', 'mv_page_view'} <= set(nomes(g)), nomes(g))

@@ -13,7 +13,7 @@ Portal independente de corretagem com os empreendimentos Vibra em São Paulo, no
 | `scripts/build.mjs` | Molde único de todas as páginas |
 | `scripts/validate.mjs` | Portão: links, FAQ = JSON-LD, 4 fatos, preços, IDs e marcas de terceiros |
 | `scripts/extract_vibra.py` → `normalize_vibra.py` → `media.py` | Atualização a partir da origem |
-| `docs/` | Medição e divergências |
+| `docs/` | Medição e divergências. Roteiro geral: `docs/frameworks/resf/PROTOCOLO_RESF.md` no MoreNumTegra |
 
 ## Publicar
 Duas chaves em `site.config.json`, cada uma com seu portão no `validate`:
@@ -30,6 +30,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-26: testes sem nenhuma rede (proxy inválido). Antes, o envio com `keepalive` do `fluxo.py` escapava do bloqueio e 9 eventos de teste (PageView e ViewContent, sem lead nem dado pessoal) chegaram à Meta.
 - 2026-12-27: sitemap com `<lastmod>` real por página. `scripts/lastmod.mjs` compara o conteúdo com `data/lastmod.json`; `npm run build` atualiza o mapa, que precisa ir junto no commit, e a publicação confere.
 - 2026-12-26: `consent.js`: ao voltar pelo navegador depois de recusar em outra página, a página recarrega sem as tags antes de o Pixel contar. Política explica a associação com a conta Google (Google Signals).
 - 2026-12-26: Meta **ligada** (`medicao.gateway.ativo: true`): Pixel pelo GTM (versão 4) e gateway, com aviso de cookies e política novos. Reverter: `false` e publicar.
