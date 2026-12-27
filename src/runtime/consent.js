@@ -290,4 +290,13 @@
     apply(p, true); opened = false; refreshUI();
     if (revoked) w.location.reload();
   });
+  // Botão Voltar: a página restaurada da memória guarda o aceite antigo e o Pixel já carregado.
+  // Se a pessoa recusou em outra página, corta o aviso antes do Pixel ouvi-lo e recarrega sem as tags.
+  w.addEventListener("pageshow", function (e) {
+    if (!e.persisted || !state) return;
+    var p = read();
+    if (!((state.analytics && !(p && p.analytics)) || (state.marketing && !(p && p.marketing)))) return;
+    e.stopImmediatePropagation();
+    gate(p); cleanup(); w.location.reload();
+  });
 })(window, document);

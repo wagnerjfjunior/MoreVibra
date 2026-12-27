@@ -46,4 +46,9 @@ with P() as p:
     a = int(time.time() * 1000) - 60000; old = {'version': 3, 'analytics': True, 'marketing': True, 'upd': True, 'updNotice': 2, 'originNotice': 1, 'savedAt': a, 'expiresAt': a + 365 * 86400000}
     c, g, gw = ctx(b, old); g.goto(H + '/'); g.wait_for_timeout(1800); ok('aceite antigo não libera a Meta e o banner volta com a novidade', not gw and g.is_visible('[data-mv-consent]') and g.is_visible('[data-mv-origin-news]')); ok('aceite antigo segue valendo para GA4', any(x['event'] == 'mv_page_view' for x in dl(g)))
     g.click('[data-mv-accept]'); g.wait_for_timeout(1800); ok('confirmou: PageView sai', [x[1]['event_name'] for x in gw] == ['PageView'], gw); ok('banner fecha', not g.is_visible('[data-mv-consent]'))
+    # Botão Voltar (bfcache): depois de recusar em outra página, o Pixel não pode ouvir o pageshow e a página recarrega.
+    V = "setTimeout(()=>dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true})),0)"; O = "sessionStorage.ouviu='0';addEventListener('pageshow',e=>{if(e.persisted)sessionStorage.ouviu='1'})"
+    g.evaluate(O); g.evaluate(V); g.wait_for_timeout(600); ok('voltar com aceite: página segue normal', g.evaluate('sessionStorage.ouviu') == '1')
+    g.evaluate(O); k = len(gw); nav = []; g.on('framenavigated', lambda f: nav.append(1)); g.evaluate("(()=>{const k='mv.consent.v3',v=JSON.parse(localStorage[k]);v.analytics=v.marketing=v.upd=false;localStorage[k]=JSON.stringify(v)})()"); g.evaluate(V); g.wait_for_timeout(1800)
+    ok('voltar após recusar: recarrega e nada sai', bool(nav) and g.evaluate('sessionStorage.ouviu') == '0' and len(gw) == k)
 print('FALHAS:', falhas); sys.exit(bool(falhas))
