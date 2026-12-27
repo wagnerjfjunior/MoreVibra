@@ -32,6 +32,7 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
 ## Changelog
+- 2026-12-27: quatro tempos de deslocamento da origem retirados por não baterem com as coordenadas ou entre si (Jardim Bonfiglioli, Vista Butantã, Veleiros e Rio Bonito), até confirmação da Vibra. Lista em `docs/DIVERGENCIAS_ORIGEM_2026-12-23.md`; `normalize_vibra.py` mantém a retirada.
 - 2026-12-27: mapa de palavras-chave por página e trava no `validate`: busca sem dona ou com duas donas, título ou H1 sem a busca principal. Zonas Leste, Oeste e Sul ganham guia próprio e tabela de preços. URLs, títulos, descrições e H1 não mudaram. Vendeu ou lançou um empreendimento? Atualize o texto da zona em `data/regioes.json`.
 - 2026-12-26: testes sem nenhuma rede (proxy inválido). Antes, o envio com `keepalive` do `fluxo.py` escapava do bloqueio e 9 eventos de teste (PageView e ViewContent, sem lead nem dado pessoal) chegaram à Meta.
 - 2026-12-27: sitemap com `<lastmod>` real por página. `scripts/lastmod.mjs` compara o conteúdo com `data/lastmod.json`; `npm run build` atualiza o mapa, que precisa ir junto no commit, e a publicação confere.

@@ -5,7 +5,10 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 RENOMEIA = {'estacao-sao-mateus': 'vibra-estacao-sao-mateus', 'parque-cidade-universitaria': 'vibra-parque-cidade-universitaria', 'vibra-estacao-vila-prudente-2': 'vibra-estacao-vila-prudente'}
 # Conflitos conferidos à mão na origem em 23/12/2026
 SEM_ESTACAO = {'vibra-estacao-oratorio': 'origem aponta Socorro (Esmeralda), na zona sul', 'vibra-campo-limpo': 'origem aponta Vila Sônia como "próximo"', 'vibra-estacao-giovanni': 'página diz 6 min de transporte público; card diz a pé',
-    'parque-cidade-universitaria': 'diz 5 min a pé do Butantã; coordenada fica a ~3,4 km em linha reta', 'vibra-paes-de-barros': 'diz 9 min a pé da Juventus-Mooca; coordenada fica a ~1,7 km em linha reta'}
+    'parque-cidade-universitaria': 'diz 5 min a pé do Butantã; coordenada fica a ~3,4 km em linha reta', 'vibra-paes-de-barros': 'diz 9 min a pé da Juventus-Mooca; coordenada fica a ~1,7 km em linha reta', 'vibra-jardim-bonfiglioli': 'diz 10 min a pé da Vila Sônia; coordenada fica a ~2,3 km em linha reta'}
+# Pontos de interesse com tempo incompatível, conferidos em 27/12/2026
+SEM_PONTO = {'vibra-vista-butanta': ('Parque Villa Lobos', 'diz 14 min a pé; coordenada fica a ~3 km em linha reta'),
+    'vibra-veleiros': ('Represa Guarapiranga', 'diz 5 min a pé; o Rio Bonito, na mesma rua, diz 6 min de carro'), 'vibra-rio-bonito': ('Represa Guarapiranga', 'diz 6 min de carro; o Veleiros, na mesma rua, diz 5 min a pé')}
 CONFERIR = {'vibra-conselheiro-carrao': '15 min a pé para ~1,4 km em linha reta: conferir', 'vibra-vila-romana': '10 min a pé para ~1 km em linha reta: conferir'}
 SEM_ENDERECO = {'estacao-sao-mateus': 'número 15997 repete o da loja na Av. Sapopemba', 'vibe-vila-olimpia': 'bairro, CEP e coordenada apontam Embu das Artes', 'bios-santo-amaro': 'numeração não conferida'}
 ROT = {'espaco':'Espaço','salao':'Salão','salão':'Salão'}
@@ -80,7 +83,9 @@ for r in json.load(open(SRC, encoding='utf8')):
     pontos = []
     for x in r['pontos']:
         n = cap(x['nome'])
+        if n == SEM_PONTO.get(s, ('',))[0]: continue
         if not any(y['nome'] == n for y in pontos): pontos.append({**x, 'nome': n})
+    if s in SEM_PONTO: al.append(f'ponto omitido: {SEM_PONTO[s][0]}: {SEM_PONTO[s][1]}')
     out.append(dict(slug=RENOMEIA.get(s, s), slug_origem=s, nome=nome, estagio=estagio, vendido=vendido, zona=zona, bairro=bairro, quartos=quartos, varanda=var, vaga=vaga,
         estacao=est, preco=preco, renda=r['renda'] if not vendido else None, areas=areas, rua=rua, cep=cep, geo={'lat': geo['latitude'], 'lng': geo['longitude']} if geo else None, loja=loja,
         torres=num(r['torres']), unidades=num(r['unidades']), vagas=num(r['vagas']) if vaga == 'opcao' and (num(r['vagas']) or 0) > 1 else None,

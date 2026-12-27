@@ -5956,12 +5956,7 @@
   ],
   "varanda": "opcao",
   "vaga": "sem",
-  "estacao": {
-   "nome": "Vila Sônia-Profa. Elisabeth Tenreiro",
-   "linha": "Amarela",
-   "min": 10,
-   "modo": "a pé"
-  },
+  "estacao": null,
   "preco": 237500,
   "renda": 3800.0,
   "areas": [
@@ -6129,7 +6124,8 @@
   "modificado": "2026-11-25T16:09:50+00:00",
   "coletado": "2026-12-23",
   "alertas": [
-   "preço da vitrine R$ 239500 difere do texto legal R$ 237900"
+   "preço da vitrine R$ 239500 difere do texto legal R$ 237900",
+   "estação omitida: diz 10 min a pé da Vila Sônia; coordenada fica a ~2,3 km em linha reta"
   ]
  },
  {
@@ -9817,11 +9813,6 @@
     "modo": "de carro"
    },
    {
-    "nome": "Represa Guarapiranga",
-    "min": 6,
-    "modo": "de carro"
-   },
-   {
     "nome": "Sam's Club",
     "min": 6,
     "modo": "de carro"
@@ -9948,7 +9939,8 @@
   "coletado": "2026-12-23",
   "alertas": [
    "preço da vitrine R$ 284900 difere do texto legal R$ 239900",
-   "CEP fora de São Paulo na origem (47660-000)"
+   "CEP fora de São Paulo na origem (47660-000)",
+   "ponto omitido: Represa Guarapiranga: diz 6 min de carro; o Veleiros, na mesma rua, diz 5 min a pé"
   ]
  },
  {
@@ -10767,11 +10759,6 @@
   ],
   "pontos": [
    {
-    "nome": "Represa Guarapiranga",
-    "min": 5,
-    "modo": "a pé"
-   },
-   {
     "nome": "Ubs Veleiros",
     "min": 3,
     "modo": "de carro"
@@ -10920,7 +10907,8 @@
   "modificado": "2026-12-17T18:14:23+00:00",
   "coletado": "2026-12-23",
   "alertas": [
-   "preço da vitrine R$ 284900 difere do texto legal R$ 274900"
+   "preço da vitrine R$ 284900 difere do texto legal R$ 274900",
+   "ponto omitido: Represa Guarapiranga: diz 5 min a pé; o Rio Bonito, na mesma rua, diz 6 min de carro"
   ]
  },
  {
@@ -12146,11 +12134,6 @@
     "modo": "a pé"
    },
    {
-    "nome": "Parque Villa Lobos",
-    "min": 14,
-    "modo": "a pé"
-   },
-   {
     "nome": "Butantã",
     "min": 7,
     "modo": "de carro"
@@ -12288,7 +12271,8 @@
   "modificado": "2026-12-17T18:49:33+00:00",
   "coletado": "2026-12-23",
   "alertas": [
-   "preço da vitrine R$ 229900 difere do texto legal R$ 236000"
+   "preço da vitrine R$ 229900 difere do texto legal R$ 236000",
+   "ponto omitido: Parque Villa Lobos: diz 14 min a pé; coordenada fica a ~3 km em linha reta"
   ]
  }
 ]
