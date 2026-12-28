@@ -1,0 +1,12 @@
+{
+  "_leia": "Destaques do topo da home, na ordem. 'imovel' monta o cartão com os dados do empreendimento (se for vendido, o build para). Nos demais, {slug.preco} e {subsidio} vêm dos dados: não digite preço à mão. 'foto' = slug/nome em data/midia.json. O primeiro é sempre a pergunta principal (H1).",
+  "segundos": 7,
+  "destaques": [
+    { "titulo": "Qual apartamento Vibra cabe na sua renda?", "texto": "{conta} em São Paulo, a partir de {menor_preco}.", "botao": "Simular agora", "link": "/simulador/", "foto": "vibra-belenzinho/capa" },
+    { "imovel": "vibra-origem-mooca" },
+    { "titulo": "Use seu FGTS na entrada", "texto": "O saldo reduz o que sai do seu bolso. Veja quanto ainda falta.", "botao": "Calcular com meu FGTS", "link": "/simulador/", "foto": "vibra-parque-vila-prudente/lazer-07" },
+    { "imovel": "vibra-vila-romana" },
+    { "titulo": "Minha Casa, Minha Vida", "texto": "Renda até {faixa2}? O desconto do governo pode chegar a {subsidio}.", "botao": "Ver minha faixa", "link": "/minha-casa-minha-vida/", "foto": "vibra-vila-romana/lazer-06" },
+    { "titulo": "Vai comprar para alugar?", "texto": "As unidades R2V não têm limite de renda da Prefeitura. Peça a lista com preço e planta.", "botao": "Receber a lista", "link": "#formulario", "nota": "Investidor: unidades R2V", "foto": "vibra-belenzinho/lazer-04" }
+  ]
+}

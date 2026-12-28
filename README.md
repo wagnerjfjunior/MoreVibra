@@ -9,6 +9,7 @@ Portal independente de corretagem com os empreendimentos Vibra em São Paulo, no
 | `site.config.json` | Domínio, corretor, CRECI, WhatsApp, Greenn, GTM e limites HIS/HMP. `null` = recurso desligado |
 | `data/empreendimentos.json` | Fatos por empreendimento, com fonte, data e alertas |
 | `data/palavras-chave.json` | Mapa RESF: a busca principal de cada página, com volume. Uma busca, uma página dona |
+| `data/carrossel.json` | Destaques do topo da home: ordem, texto, foto e link. Imóvel vendido ou foto inexistente derruba o build |
 | `data/regioes.json` | Texto próprio de cada zona. Dados entram por `{slug.campo}`; número digitado à mão é recusado |
 | `src/runtime/` | Módulos portados do JDP (`fbedc96`): consentimento V3, medição, origem do lead, formulário 49, gate do WhatsApp |
 | `tests/fluxo.py` | Fluxo no navegador com a Greenn simulada (nenhum lead real) |
@@ -31,7 +32,11 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
+## Simulador
+`/simulador/` e a página de cada imóvel à venda usam a mesma conta (`src/runtime/simulador.js`). Faixas, juros e hipóteses ficam em `mcmv`, no `site.config.json`; a fonte dos juros está no campo `fonte_juros`. Preço e renda de referência vêm dos dados. O resultado aparece sem cadastro, e renda e saldo digitados não saem da página: só a faixa de renda é preenchida no formulário. Teste: `python3 tests/topo_simulador.py`.
+
 ## Changelog
+- 2026-12-28: carrossel no topo da home; simulador próprio com página e versão em cada imóvel; aviso de cookies curto (o detalhe continua em Personalizar e na política); motivo do WhatsApp já escolhido; home mostra 9 imóveis e abre os demais por botão. Evento novo `mv_simulation` no dataLayer, só com a quantidade de resultados: falta criar o acionador no GTM.
 - 2026-12-27: quatro tempos de deslocamento da origem retirados por não baterem com as coordenadas ou entre si (Jardim Bonfiglioli, Vista Butantã, Veleiros e Rio Bonito), até confirmação da Vibra. Lista em `docs/DIVERGENCIAS_ORIGEM_2026-12-23.md`; `normalize_vibra.py` mantém a retirada.
 - 2026-12-27: mapa de palavras-chave por página e trava no `validate`: busca sem dona ou com duas donas, título ou H1 sem a busca principal. Zonas Leste, Oeste e Sul ganham guia próprio e tabela de preços. URLs, títulos, descrições e H1 não mudaram. Vendeu ou lançou um empreendimento? Atualize o texto da zona em `data/regioes.json`.
 - 2026-12-27: origem do lead ao usar o botão Voltar: `src/runtime/attribution.js` relê a escolha antes do `consent.js`, igual ao JDP. Novo teste `node tests/attribution.mjs --mutations` (44 casos, 28 mutações); sem a correção, 3 casos falham. Consentimento e envio não mudaram.

@@ -23,7 +23,7 @@
     var cards = [].slice.call(g.querySelectorAll(".card")), conta = d.getElementById("conta"), F = { zona: "", pe: false };
     var norm = function (s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
     var txt = d.getElementById("f-texto"), renda = d.getElementById("f-renda"), qt = d.getElementById("f-quartos");
-    var total = 0, espera = 0, ultimo = "";
+    var total = 0, espera = 0, ultimo = "", todos = d.getElementById("f-todos"), LIMITE = 9, aberto = !todos;
     function emitir(ev, p) { p.result_count = total; p.placement = "content"; if (w.MVMeasure) w.MVMeasure.emit(ev, "consideration", p); }
     function medir(dim, val) { emitir("mv_catalog_filter", { filter_dimension: dim, filter_value: val }); }
     // Só o estado da busca é medido: nunca o texto digitado nem a renda escolhida.
@@ -31,19 +31,21 @@
     if (qt) qt.addEventListener("change", function () { filtrar(); medir("bedrooms", qt.value || "all"); });
     function filtrar() {
       var n = 0, semRenda = 0, t = norm(txt ? txt.value.trim() : ""), r = renda ? Number(renda.value) : 0, q = qt ? qt.value : "";
+      var curto = !aberto && !t && !r && !q && !F.zona && !F.pe;
       cards.forEach(function (c) {
         var x = c.dataset, base = (!t || norm(x.busca).indexOf(t) > -1) && (!F.zona || x.zona === F.zona) && (!q || x.quartos.indexOf(q) > -1) && (!F.pe || x.pe === "1");
         var ok = base && (!r || (x.renda && Number(x.renda) <= r));
         if (base && r && !x.renda) semRenda++;
-        c.hidden = !ok; if (ok) n++;
+        if (ok) n++; c.hidden = !ok || (curto && n > LIMITE);
       });
-      total = n;
+      total = n; if (todos) todos.hidden = !curto || n <= LIMITE;
       conta.textContent = (n === 0 ? "Nenhum empreendimento com esses filtros. Amplie a renda ou a região." : n === 1 ? "1 empreendimento" : n + " empreendimentos") + (semRenda ? " · " + semRenda + " com renda sob consulta" : "");
     }
     [txt, renda, qt].forEach(function (i) { if (i) i.addEventListener(i.tagName === "SELECT" ? "change" : "input", filtrar); });
     d.querySelectorAll("[data-zona]").forEach(function (b) { if (b.tagName !== "BUTTON") return; b.addEventListener("click", function () {
       F.zona = b.dataset.zona; d.querySelectorAll("button[data-zona]").forEach(function (o) { o.setAttribute("aria-pressed", o === b); }); filtrar(); medir("zone", F.zona ? F.zona.toLowerCase().replace(" ", "_") : "all"); }); });
     var pe = d.getElementById("f-pe"); if (pe) pe.addEventListener("click", function () { F.pe = !F.pe; pe.setAttribute("aria-pressed", F.pe); filtrar(); medir("walk_to_station", F.pe ? "yes" : "all"); });
+    if (todos) todos.addEventListener("click", function () { aberto = true; filtrar(); var p = cards[LIMITE]; if (p) p.focus(); });
     var ver = d.getElementById("f-ver"); if (ver) ver.addEventListener("click", function () { d.getElementById("imoveis").scrollIntoView(); });
     filtrar();
   }
