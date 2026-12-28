@@ -206,6 +206,8 @@
     const out = [];
     const put = (key, value) => { if (value) out.push([key, value]); };
     try {
+      // RESF: a página do envio faz parte do pedido e vai sempre, em qualquer formulário (só o caminho, sem parâmetros).
+      put("conversion_page", attributionPath(window.location.pathname));
       const c = ctx || {};
       put("project_name", c.project);
       put("form_placement", c.placement);
@@ -228,7 +230,6 @@
         }
       } catch (_) { /* Cookies bloqueados: vale a origem da URL. */ }
       if (analytics) {
-        put("conversion_page", attributionPath(window.location.pathname));
         for (const key of ATTRIBUTION_FIELDS.analytics) put(key, acquisition[key]);
         const client = /^GA\d+\.\d+\.(\d+\.\d+)$/.exec(cookies.get("_ga") || "");
         if (client) put("ga_client_id", client[1]);
