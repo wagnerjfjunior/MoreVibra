@@ -83,6 +83,20 @@
         13000,
         600000
       ]
-    ]
+    ],
+    "fonte_juros": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts (atualizada em 28/10/2026; Sul, Sudeste e Centro-Oeste). [renda até, cotista do FGTS, não cotista]",
+    "juros": [
+      [2160, 4.25, 4.75],
+      [2850, 4.5, 5],
+      [3200, 4.75, 5.25],
+      [3500, 5, 5.5],
+      [4000, 5.5, 6],
+      [5000, 6.5, 7],
+      [9600, 7.66, 8.16],
+      [13000, 10, 10]
+    ],
+    "prazo": 360,
+    "comprometimento": 0.3,
+    "cota": 0.8
   }
 }
