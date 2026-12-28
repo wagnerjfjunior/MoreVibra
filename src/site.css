@@ -102,3 +102,4 @@ html.mv-wag-open{overflow:hidden}html.mv-wag-open .wa-float{display:none}
 @media(max-width:940px){.slide .wrap,.sim-topo{grid-template-columns:1fr}.slide .wrap{gap:18px;align-content:start}.slide picture{order:-1}.slide img{height:200px}.slide{padding-top:16px}.barra .btn{padding-inline:10px}}
 @media(max-width:600px){.sim-l{grid-template-columns:1fr}.carro .busca{padding:18px}.topo nav{gap:16px}.barra .btn{flex:1 1 0;font-size:.98rem}}
 @media(max-width:480px){.form .tel,.mv-wag .tel{grid-template-columns:104px minmax(0,1fr)}.mv-consent{padding:12px 14px;font-size:.84rem;line-height:1.45}.mv-consent p{margin:4px 0 8px}.mv-c-btns{grid-template-columns:1fr 1fr 1fr;gap:6px}.mv-c-btns [data-mv-custom]{grid-column:auto}.mv-c-btns .btn{padding:.5em .3em;font-size:.82rem}}
+.slide img.arte{object-position:50% 50%}
