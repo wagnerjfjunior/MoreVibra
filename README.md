@@ -32,23 +32,23 @@ Faixas de renda do formulário (`rendas`) e do Minha Casa, Minha Vida (`mcmv`) t
 
 Todo janeiro: revisar os limites HIS/HMP no decreto do ano. O build avisa.
 
-## Fotos do carrossel
-Em `public/img/carrossel` (640 e 1200 px), do Pexels: uso comercial permitido, sem crédito obrigatório (https://www.pexels.com/license/). Não sugerir que as pessoas são clientes nem que recomendam o site.
+## Imagens do carrossel
+Em `public/img/carrossel` (640 e 1200 px).
 
 | Arquivo | Origem |
 |---|---|
-| `casa-propria` | pexels.com/photo/36729704 |
-| `fgts` | pexels.com/photo/6964107 |
-| `minha-casa-minha-vida` | pexels.com/photo/7414950 |
-| `investidor` | pexels.com/photo/8292791 |
+| `casa-propria` | pexels.com/photo/8292791 (uso comercial livre) |
+| `investidor` | pixabay.com/photos/2724245 (Pixabay Content License) |
+| `minha-casa-minha-vida` | Arquivo oficial do Ministério das Cidades (gov.br/cidades, Central de conteúdos, Marcas e Manual). Não alterar cor nem proporção; manter área livre em volta |
+| `fgts` | Enviado pelo Wagner. Não há autorização de uso arquivada |
 
-Não usar os logotipos do Minha Casa, Minha Vida, do FGTS ou da Caixa, nem fotos de busca, sem autorização. No destaque de investidor, não prometer valorização nem renda.
+Os destaques com logotipo público levam o `aviso` de que o site não tem vínculo com o governo nem com a Caixa. Não usar fotos de resultado de busca. No destaque de investidor, não prometer valorização nem renda.
 
 ## Simulador
 `/simulador/` e a página de cada imóvel à venda usam a mesma conta (`src/runtime/simulador.js`). Faixas, juros e hipóteses ficam em `mcmv`, no `site.config.json`; a fonte dos juros está no campo `fonte_juros`. Preço e renda de referência vêm dos dados. O resultado aparece sem cadastro, e renda e saldo digitados não saem da página: só a faixa de renda é preenchida no formulário. Teste: `python3 tests/topo_simulador.py`.
 
 ## Changelog
-- 2026-12-28: fotos reais (Pexels) no carrossel para casa própria, FGTS, Minha Casa, Minha Vida e investidor.
+- 2026-12-28: carrossel com logotipos do Minha Casa, Minha Vida e do FGTS e fotos licenciadas para casa própria e investidor.
 - 2026-12-28: carrossel no topo da home; simulador próprio com página e versão em cada imóvel; aviso de cookies curto (o detalhe continua em Personalizar e na política); motivo do WhatsApp já escolhido; home mostra 9 imóveis e abre os demais por botão. Evento novo `mv_simulation` no dataLayer, só com a quantidade de resultados: falta criar o acionador no GTM.
 - 2026-12-27: quatro tempos de deslocamento da origem retirados por não baterem com as coordenadas ou entre si (Jardim Bonfiglioli, Vista Butantã, Veleiros e Rio Bonito), até confirmação da Vibra. Lista em `docs/DIVERGENCIAS_ORIGEM_2026-12-23.md`; `normalize_vibra.py` mantém a retirada.
 - 2026-12-27: mapa de palavras-chave por página e trava no `validate`: busca sem dona ou com duas donas, título ou H1 sem a busca principal. Zonas Leste, Oeste e Sul ganham guia próprio e tabela de preços. URLs, títulos, descrições e H1 não mudaram. Vendeu ou lançou um empreendimento? Atualize o texto da zona em `data/regioes.json`.

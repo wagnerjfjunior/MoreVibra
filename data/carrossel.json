@@ -4,10 +4,10 @@
   "destaques": [
     { "titulo": "Qual apartamento Vibra cabe na sua renda?", "texto": "{conta} em São Paulo, a partir de {menor_preco}.", "botao": "Simular agora", "link": "/simulador/", "foto": "vibra-belenzinho/capa" },
     { "imovel": "vibra-origem-mooca" },
-    { "titulo": "Troque o aluguel pela casa própria", "texto": "Compare o que você paga hoje com a parcela estimada.", "botao": "Ver minha parcela", "link": "/simulador/", "foto": "banco/casa-propria", "foco": 5, "alt": "Casal sorrindo com a chave na mão entre caixas de mudança" },
-    { "titulo": "Use seu FGTS na entrada", "texto": "O saldo reduz o que sai do seu bolso. Veja quanto ainda falta.", "botao": "Calcular com meu FGTS", "link": "/simulador/", "foto": "banco/fgts", "foco": 5, "alt": "Casal fazendo contas com calculadora e notebook na mesa" },
+    { "titulo": "Troque o aluguel pela casa própria", "texto": "Compare o que você paga hoje com a parcela estimada.", "botao": "Ver minha parcela", "link": "/simulador/", "foto": "banco/casa-propria", "foco": 35, "alt": "Entrega de uma chave com chaveiro de casinha" },
+    { "titulo": "Use seu FGTS na entrada", "texto": "O saldo reduz o que sai do seu bolso. Veja quanto ainda falta.", "botao": "Calcular com meu FGTS", "link": "/simulador/", "foto": "banco/fgts", "foco": 50, "alt": "Logotipo do FGTS, Fundo de Garantia do Tempo de Serviço", "aviso": "Site de corretor, sem vínculo com o governo nem com a Caixa." },
     { "imovel": "vibra-vila-romana" },
-    { "titulo": "Minha Casa, Minha Vida", "texto": "Renda até {faixa2}? O desconto do governo pode chegar a {subsidio}.", "botao": "Ver minha faixa", "link": "/minha-casa-minha-vida/", "foto": "banco/minha-casa-minha-vida", "foco": 62, "alt": "Família com criança brincando nas caixas de mudança" },
-    { "titulo": "Vai comprar para alugar?", "texto": "As unidades R2V não têm limite de renda da Prefeitura. Peça a lista com preço e planta.", "botao": "Receber a lista", "link": "#formulario", "nota": "Investidor: unidades R2V", "foto": "banco/investidor", "foco": 35, "alt": "Entrega de uma chave com chaveiro de casinha" }
+    { "titulo": "Minha Casa, Minha Vida", "texto": "Renda até {faixa2}? O desconto do governo pode chegar a {subsidio}.", "botao": "Ver minha faixa", "link": "/minha-casa-minha-vida/", "foto": "banco/minha-casa-minha-vida", "foco": 50, "alt": "Logotipo do programa Minha Casa, Minha Vida", "aviso": "Site de corretor, sem vínculo com o governo nem com a Caixa." },
+    { "titulo": "Vai comprar para alugar?", "texto": "As unidades R2V não têm limite de renda da Prefeitura. Peça a lista com preço e planta.", "botao": "Receber a lista", "link": "#formulario", "nota": "Investidor: unidades R2V", "foto": "banco/investidor", "foco": 75, "alt": "Pilhas de moedas ao lado de uma casinha de madeira" }
   ]
 }
