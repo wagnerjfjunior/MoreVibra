@@ -8,7 +8,8 @@
   "git": {
     "deploymentEnabled": {
       "**": false,
-      "main": true
+      "main": true,
+      "claude/home-carrossel-simulador": true
     }
   },
   "headers": [
