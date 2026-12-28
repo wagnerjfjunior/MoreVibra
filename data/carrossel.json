@@ -1,13 +1,13 @@
 {
-  "_leia": "Destaques do topo da home, na ordem. 'imovel' monta o cartão com os dados do empreendimento (se for vendido, o build para). Nos demais, {slug.preco} e {subsidio} vêm dos dados: não digite preço à mão. 'foto' = slug/nome em data/midia.json, ou arte/nome para as imagens de public/img/carrossel (com 'alt'). O primeiro é sempre a pergunta principal (H1).",
+  "_leia": "Destaques do topo da home, na ordem. 'imovel' monta o cartão com os dados do empreendimento (se for vendido, o build para). Nos demais, {slug.preco} e {subsidio} vêm dos dados: não digite preço à mão. 'foto' = slug/nome em data/midia.json, ou banco/nome para as fotos de public/img/carrossel (com 'alt'); 'foco' é a altura do corte no celular, de 0 (topo) a 100. O primeiro é sempre a pergunta principal (H1).",
   "segundos": 7,
   "destaques": [
     { "titulo": "Qual apartamento Vibra cabe na sua renda?", "texto": "{conta} em São Paulo, a partir de {menor_preco}.", "botao": "Simular agora", "link": "/simulador/", "foto": "vibra-belenzinho/capa" },
     { "imovel": "vibra-origem-mooca" },
-    { "titulo": "Troque o aluguel pela casa própria", "texto": "Compare o que você paga hoje com a parcela estimada.", "botao": "Ver minha parcela", "link": "/simulador/", "foto": "arte/casa-propria", "alt": "Ilustração de uma porta aberta com a chave, caixas de mudança e um sofá" },
-    { "titulo": "Use seu FGTS na entrada", "texto": "O saldo reduz o que sai do seu bolso. Veja quanto ainda falta.", "botao": "Calcular com meu FGTS", "link": "/simulador/", "foto": "arte/fgts", "alt": "Ilustração: carteira de trabalho mais moedas é igual à chave da casa" },
+    { "titulo": "Troque o aluguel pela casa própria", "texto": "Compare o que você paga hoje com a parcela estimada.", "botao": "Ver minha parcela", "link": "/simulador/", "foto": "banco/casa-propria", "foco": 5, "alt": "Casal sorrindo com a chave na mão entre caixas de mudança" },
+    { "titulo": "Use seu FGTS na entrada", "texto": "O saldo reduz o que sai do seu bolso. Veja quanto ainda falta.", "botao": "Calcular com meu FGTS", "link": "/simulador/", "foto": "banco/fgts", "foco": 5, "alt": "Casal fazendo contas com calculadora e notebook na mesa" },
     { "imovel": "vibra-vila-romana" },
-    { "titulo": "Minha Casa, Minha Vida", "texto": "Renda até {faixa2}? O desconto do governo pode chegar a {subsidio}.", "botao": "Ver minha faixa", "link": "/minha-casa-minha-vida/", "foto": "arte/minha-casa-minha-vida", "alt": "Ilustração de uma família de mãos dadas em frente ao prédio" },
-    { "titulo": "Vai comprar para alugar?", "texto": "As unidades R2V não têm limite de renda da Prefeitura. Peça a lista com preço e planta.", "botao": "Receber a lista", "link": "#formulario", "nota": "Investidor: unidades R2V", "foto": "arte/investidor", "alt": "Fachada do Vibra Reserva Marajoara com uma chave e a placa Aluga-se" }
+    { "titulo": "Minha Casa, Minha Vida", "texto": "Renda até {faixa2}? O desconto do governo pode chegar a {subsidio}.", "botao": "Ver minha faixa", "link": "/minha-casa-minha-vida/", "foto": "banco/minha-casa-minha-vida", "foco": 62, "alt": "Família com criança brincando nas caixas de mudança" },
+    { "titulo": "Vai comprar para alugar?", "texto": "As unidades R2V não têm limite de renda da Prefeitura. Peça a lista com preço e planta.", "botao": "Receber a lista", "link": "#formulario", "nota": "Investidor: unidades R2V", "foto": "banco/investidor", "foco": 35, "alt": "Entrega de uma chave com chaveiro de casinha" }
   ]
 }
