@@ -148,6 +148,15 @@
     j.onload = function () { gate(state); if (state) gtag("consent", "update", flags(state)); clarityConsent(state); };
     d.head.appendChild(j);
   }
+  // Velocidade real do visitante (RESF): arquivo único do núcleo, só depois do aceite de análise.
+  var wvStarted = false;
+  function loadWV() {
+    if (!live || wvStarted) return;
+    wvStarted = true;
+    var j = d.createElement("script"); j.async = true; j.src = "/resf-web-vitals.js?v=1";
+    j.setAttribute("data-resf-site", "mv");
+    d.head.appendChild(j);
+  }
   function same(a, b) { return !!a === !!b && (!a || (a.analytics === b.analytics && a.marketing === b.marketing && !!a.upd===!!b.upd)); }
   function announce(p) {
     // Os gatilhos legados do GTM recebem "accept" só no aceite total; preferências granulares
@@ -167,6 +176,7 @@
     gtag("consent", "update", flags(p));
     if (!live) return;
     if (p && (p.analytics || p.marketing)) loadGTM();
+    if (p && p.analytics) loadWV();
     if (p && p.analytics && !p.marketing) loadClarityPartial();
     clarityConsent(p);
     if (notify || (p && !previous && gtmStarted)) announce(p);

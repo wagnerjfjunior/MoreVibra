@@ -59,6 +59,11 @@ for (const f of P) { const h = fs.readFileSync(f, "utf8"), ob = f.includes("obri
   if (/<!--/.test(pol)) err.push("marcador condicional sobrou na política");
   if (on === pol.includes("não usa o Pixel da Meta") || on !== hm.includes("Google e a Meta")) err.push("texto de privacidade não corresponde ao uso da Meta"); }
 if (!fs.readFileSync("dist/politicadeprivacidade/index.html", "utf8").includes(C.privacidade.controlador)) err.push("política sem o controlador do config");
+/* Web Vitals: arquivo único do RESF (v1/core/web-vitals, versão 1). Altere lá, não aqui. */
+{ const { createHash } = await import("node:crypto"), wv = "dist/resf-web-vitals.js", SHA = "3f5d751ef93141fa489c494c7d9fb2f4e116d531176b13561695f2591c404290";
+  if (!fs.existsSync(wv) || createHash("sha256").update(fs.readFileSync(wv)).digest("hex") !== SHA) err.push("resf-web-vitals.js ausente ou diferente do núcleo do RESF");
+  if (!fs.readFileSync("dist/site.js", "utf8").includes('"/resf-web-vitals.js?v=1"')) err.push("site.js não carrega o Web Vitals");
+  for (const f of P) if (!fs.readFileSync(f, "utf8").includes("/site.js?v=")) err.push(`${f}: sem site.js, não mede`); }
 for (const r of PROIBIDOS.slice(0, 5)) { const m = fs.readFileSync("dist/site.js", "utf8").match(r); if (m) err.push("site.js: conteúdo proibido " + m[0]); }
 if (C.habitacao.vigencia !== String(new Date().getFullYear())) console.warn(`AVISO: limites HIS/HMP são de ${C.habitacao.vigencia}; revisar o decreto do ano.`);
 if (err.length) { console.error(err.slice(0, 40).join("\n") + `\n${err.length} erro(s)`); process.exit(1); }
