@@ -43,7 +43,9 @@
   function validateAck(body, res, sent) {
     var l = body && body.lead;
     if (!l || typeof l !== "object" || Array.isArray(l) || !sent || !res || res.status !== 200) return false;
-    if (!Number.isSafeInteger(l.id) || l.id <= 0 || l.register_form !== 49 || l.status !== "active" || l.origin !== "Cadastro formulario") return false;
+    if (!Number.isSafeInteger(l.id) || l.id <= 0 || l.register_form !== 49 || l.status !== "active") return false;
+    // origin diz como o CONTATO nasceu, não este envio: quem já estava na base volta com "Painel antigo" e outros (visto em 28/12/2026).
+    if (typeof l.origin !== "string" || !l.origin.trim()) return false;
     if (typeof l.name !== "string" || typeof l.email !== "string" || typeof l.phone !== "string") return false;
     var name = function (x) { return String(x).normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase(); };
     var email = function (x) { return String(x).trim().toLowerCase(); };

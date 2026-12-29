@@ -14,7 +14,7 @@ def ctx(b, ack=True, st=200, **k):
             return r.fulfill(path=f, content_type=TIPO.get(f.rsplit('.', 1)[-1], 'text/plain')) if os.path.isfile(f) else r.fulfill(status=404, body='')
         if 'form/register' in x:
             d = dict(re.findall(r'name="([^"]+)"\r\n\r\n([^\r]*)', r.request.post_data or '')); e['posts'].append(d)
-            l = {'id': 7, 'register_form': 49 if ack else 48, 'status': 'active', 'origin': 'Cadastro formulario', 'name': d.get('nome'), 'email': d.get('email'), 'phone': d.get('telefone')}
+            l = {'id': 7, 'register_form': 49 if ack else 48, 'status': 'active', 'origin': 'Painel antigo', 'name': d.get('nome'), 'email': d.get('email'), 'phone': d.get('telefone')}
             return r.fulfill(status=st, content_type='application/json', headers={'access-control-allow-origin': '*'}, body=json.dumps({'lead': l}))
         if 'wa.me' in x: e['wa'].append(u.unquote(x)); return r.fulfill(content_type='text/html', body='<p>wa</p>')
         e['ext'].append(x); r.abort()
